@@ -23,7 +23,7 @@
     <property name="creation_time">2026-11-24T16:50:05</property>
     <property name="shotcut:skipConvert">0</property>
     <property name="shotcut:hash">fafddf62f015c22eed88bf028b60a341</property>
-    <property name="ignore_points">0</property>
+    <property name="ignore_points">1</property>
     <property name="shotcut:caption">activities__files_narration.mp3</property>
     <property name="xml">was here</property>
   </chain>
@@ -380,6 +380,68 @@ autistic shrek</property>
       <property name="shotcut:pointSize">60</property>
     </filter>
   </producer>
+  <chain id="chain1" out="00:00:40.520">
+    <property name="length">00:00:40.560</property>
+    <property name="eof">pause</property>
+    <property name="resource">/home/kevkevplays/GitHub/interactive-media-repository/video production activity/activities__files_narration.mp3</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="meta.media.nb_streams">1</property>
+    <property name="meta.media.0.stream.type">audio</property>
+    <property name="meta.media.0.codec.sample_fmt">fltp</property>
+    <property name="meta.media.0.codec.sample_rate">44100</property>
+    <property name="meta.media.0.codec.channels">2</property>
+    <property name="meta.media.0.codec.layout">stereo</property>
+    <property name="meta.media.0.codec.name">mp3float</property>
+    <property name="meta.media.0.codec.long_name">MP3 (MPEG audio layer 3)</property>
+    <property name="meta.media.0.codec.bit_rate">154536</property>
+    <property name="meta.attr.0.stream.encoder.markup">LAME3.100</property>
+    <property name="seekable">1</property>
+    <property name="audio_index">0</property>
+    <property name="video_index">-1</property>
+    <property name="creation_time">2026-11-24T16:50:05</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="xml">was here</property>
+    <property name="shotcut:hash">fafddf62f015c22eed88bf028b60a341</property>
+  </chain>
+  <producer id="producer10" in="00:00:00.000" out="03:59:59.960">
+    <property name="length">04:00:00.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">/home/kevkevplays/GitHub/interactive-media-repository/video production activity/imageForAlwaysOn.jpg</property>
+    <property name="ttl">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="seekable">1</property>
+    <property name="format">1</property>
+    <property name="meta.media.width">510</property>
+    <property name="meta.media.height">680</property>
+    <property name="mlt_service">qimage</property>
+    <property name="creation_time">2026-11-24T22:31:14</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="shotcut:caption">imageForAlwaysOn.jpg</property>
+    <property name="shotcut:hash">a4b1224a785de4494e7a4264108499c4</property>
+    <property name="ignore_points">0</property>
+    <property name="xml">was here</property>
+  </producer>
+  <producer id="producer11" in="00:00:00.000" out="03:59:59.960">
+    <property name="length">04:00:00.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">/home/kevkevplays/GitHub/interactive-media-repository/video production activity/scawwyFirebreathingDwagon.png</property>
+    <property name="ttl">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="seekable">1</property>
+    <property name="format">2</property>
+    <property name="meta.media.width">1024</property>
+    <property name="meta.media.height">1024</property>
+    <property name="mlt_service">qimage</property>
+    <property name="creation_time">2026-11-24T20:32:10</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="shotcut:caption">scawwyFirebreathingDwagon.png</property>
+    <property name="shotcut:hash">ea5d5bf3bf92bf4ebc1fbcee82901d2c</property>
+    <property name="ignore_points">0</property>
+    <property name="xml">was here</property>
+  </producer>
   <playlist id="main_bin" title="Shotcut version 26.11.15">
     <property name="shotcut:colorTransfer">sdr</property>
     <property name="shotcut:projectAudioChannels">2</property>
@@ -397,9 +459,12 @@ autistic shrek</property>
     <entry producer="producer7" in="00:00:00.000" out="00:00:03.960"/>
     <entry producer="producer8" in="00:00:00.000" out="00:00:03.960"/>
     <entry producer="producer9" in="00:00:00.000" out="00:00:03.960"/>
+    <entry producer="chain1" in="00:00:00.000" out="00:00:40.520"/>
+    <entry producer="producer10" in="00:00:03.960" out="02:37:13.640"/>
+    <entry producer="producer11" in="00:00:00.000" out="00:00:03.960"/>
   </playlist>
-  <producer id="black" in="00:00:00.000" out="00:00:45.040">
-    <property name="length">00:00:45.080</property>
+  <producer id="black" in="00:00:00.000" out="00:01:35.040">
+    <property name="length">00:01:35.080</property>
     <property name="eof">pause</property>
     <property name="resource">0</property>
     <property name="aspect_ratio">1</property>
@@ -408,12 +473,12 @@ autistic shrek</property>
     <property name="set.test_audio">0</property>
   </producer>
   <playlist id="background">
-    <entry producer="black" in="00:00:00.000" out="00:00:45.040"/>
+    <entry producer="black" in="00:00:00.000" out="00:01:35.040"/>
   </playlist>
-  <chain id="chain1" out="00:00:40.520">
+  <chain id="chain2" out="00:00:40.520">
     <property name="length">00:00:40.560</property>
     <property name="eof">pause</property>
-    <property name="resource">/home/kevyn/GitHub/interactive-media-repository/video production activity/activities__files_narration.mp3</property>
+    <property name="resource">/home/kevkevplays/GitHub/interactive-media-repository/video production activity/activities__files_narration.mp3</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="meta.media.nb_streams">1</property>
     <property name="meta.media.0.stream.type">audio</property>
@@ -428,9 +493,10 @@ autistic shrek</property>
     <property name="seekable">1</property>
     <property name="audio_index">0</property>
     <property name="video_index">-1</property>
-    <property name="creation_time">2026-11-24T17:30:43</property>
+    <property name="creation_time">2026-11-24T16:50:05</property>
     <property name="astream">0</property>
     <property name="shotcut:skipConvert">1</property>
+    <property name="xml">was here</property>
     <property name="shotcut:hash">fafddf62f015c22eed88bf028b60a341</property>
     <property name="shotcut:caption">activities__files_narration.mp3</property>
   </chain>
@@ -438,7 +504,10 @@ autistic shrek</property>
     <property name="shotcut:video">1</property>
     <property name="shotcut:name">V1</property>
     <blank length="00:00:09.640"/>
-    <entry producer="chain1" in="00:00:05.120" out="00:00:40.520"/>
+    <entry producer="chain2" in="00:00:05.320" out="00:00:40.520"/>
+    <blank length="00:00:05.320"/>
+    <blank length="00:00:39.560"/>
+    <entry producer="chain2" in="00:00:35.240" out="00:00:40.520"/>
     <filter id="filter10">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.1.audio_level.</property>
@@ -448,44 +517,7 @@ autistic shrek</property>
       <property name="shotcut:hiddenPosition">post</property>
     </filter>
   </playlist>
-  <producer id="producer10" in="00:00:00.000" out="03:59:59.960">
-    <property name="length">04:00:00.000</property>
-    <property name="eof">pause</property>
-    <property name="resource">#00000000</property>
-    <property name="aspect_ratio">1</property>
-    <property name="mlt_service">color</property>
-    <property name="mlt_image_format">rgba</property>
-    <property name="shotcut:caption">transparent</property>
-    <property name="shotcut:detail">transparent</property>
-    <property name="ignore_points">0</property>
-    <property name="xml">was here</property>
-    <property name="seekable">1</property>
-    <property name="meta.shotcut.vui">1</property>
-    <filter id="filter11" out="00:00:03.960">
-      <property name="argument">Kevyn Carmody
-autistic shrek</property>
-      <property name="geometry">0 810 1920 270 1</property>
-      <property name="family">Sans</property>
-      <property name="size">80</property>
-      <property name="weight">700</property>
-      <property name="style">normal</property>
-      <property name="fgcolour">#ffffffff</property>
-      <property name="bgcolour">#00000000</property>
-      <property name="olcolour">#aa000000</property>
-      <property name="pad">0</property>
-      <property name="halign">center</property>
-      <property name="valign">top</property>
-      <property name="outline">3</property>
-      <property name="underline">0</property>
-      <property name="strikethrough">0</property>
-      <property name="opacity">1.0</property>
-      <property name="mlt_service">dynamictext</property>
-      <property name="shotcut:filter">dynamicText</property>
-      <property name="shotcut:usePointSize">1</property>
-      <property name="shotcut:pointSize">60</property>
-    </filter>
-  </producer>
-  <producer id="producer11" in="00:00:00.000" out="03:59:59.960">
+  <producer id="producer12" in="00:00:00.000" out="03:59:59.960">
     <property name="length">04:00:00.000</property>
     <property name="eof">pause</property>
     <property name="resource">#00000000</property>
@@ -521,7 +553,7 @@ autistic shrek</property>
       <property name="shotcut:pointSize">60</property>
     </filter>
   </producer>
-  <producer id="producer12" in="00:00:00.000" out="03:59:59.960">
+  <producer id="producer13" in="00:00:00.000" out="03:59:59.960">
     <property name="length">04:00:00.000</property>
     <property name="eof">pause</property>
     <property name="resource">#00000000</property>
@@ -557,7 +589,7 @@ autistic shrek</property>
       <property name="shotcut:pointSize">60</property>
     </filter>
   </producer>
-  <producer id="producer13" in="00:00:00.000" out="03:59:59.960">
+  <producer id="producer14" in="00:00:00.000" out="03:59:59.960">
     <property name="length">04:00:00.000</property>
     <property name="eof">pause</property>
     <property name="resource">#00000000</property>
@@ -593,7 +625,7 @@ autistic shrek</property>
       <property name="shotcut:pointSize">60</property>
     </filter>
   </producer>
-  <producer id="producer14" in="00:00:00.000" out="03:59:59.960">
+  <producer id="producer15" in="00:00:00.000" out="03:59:59.960">
     <property name="length">04:00:00.000</property>
     <property name="eof">pause</property>
     <property name="resource">#00000000</property>
@@ -629,7 +661,7 @@ autistic shrek</property>
       <property name="shotcut:pointSize">60</property>
     </filter>
   </producer>
-  <producer id="producer15" in="00:00:00.000" out="03:59:59.960">
+  <producer id="producer16" in="00:00:00.000" out="03:59:59.960">
     <property name="length">04:00:00.000</property>
     <property name="eof">pause</property>
     <property name="resource">#00000000</property>
@@ -665,7 +697,7 @@ autistic shrek</property>
       <property name="shotcut:pointSize">60</property>
     </filter>
   </producer>
-  <producer id="producer16" in="00:00:00.000" out="03:59:59.960">
+  <producer id="producer17" in="00:00:00.000" out="03:59:59.960">
     <property name="length">04:00:00.000</property>
     <property name="eof">pause</property>
     <property name="resource">#00000000</property>
@@ -702,7 +734,7 @@ but none prevailed.</property>
       <property name="shotcut:pointSize">60</property>
     </filter>
   </producer>
-  <producer id="producer17" in="00:00:00.000" out="03:59:59.960">
+  <producer id="producer18" in="00:00:00.000" out="03:59:59.960">
     <property name="length">04:00:00.000</property>
     <property name="eof">pause</property>
     <property name="resource">#00000000</property>
@@ -738,7 +770,7 @@ but none prevailed.</property>
       <property name="shotcut:pointSize">60</property>
     </filter>
   </producer>
-  <producer id="producer18" in="00:00:00.000" out="03:59:59.960">
+  <producer id="producer19" in="00:00:00.000" out="03:59:59.960">
     <property name="length">04:00:00.000</property>
     <property name="eof">pause</property>
     <property name="resource">#00000000</property>
@@ -774,7 +806,7 @@ but none prevailed.</property>
       <property name="shotcut:pointSize">60</property>
     </filter>
   </producer>
-  <producer id="producer19" in="00:00:00.000" out="03:59:59.960">
+  <producer id="producer20" in="00:00:00.000" out="03:59:59.960">
     <property name="length">04:00:00.000</property>
     <property name="eof">pause</property>
     <property name="resource">#00000000</property>
@@ -813,17 +845,16 @@ but none prevailed.</property>
   <playlist id="playlist1">
     <property name="shotcut:video">1</property>
     <property name="shotcut:name">V2</property>
-    <entry producer="producer10" in="00:00:00.000" out="00:00:03.960"/>
-    <blank length="00:00:05.640"/>
-    <entry producer="producer11" in="00:00:00.000" out="00:00:03.960"/>
-    <entry producer="producer12" in="00:00:00.000" out="00:00:03.840"/>
-    <entry producer="producer13" in="00:00:00.000" out="00:00:03.960"/>
-    <entry producer="producer14" in="00:00:00.000" out="00:00:02.400"/>
-    <entry producer="producer15" in="00:00:00.000" out="00:00:03.560"/>
-    <entry producer="producer16" in="00:00:00.000" out="00:00:04.520"/>
-    <entry producer="producer17" in="00:00:00.000" out="00:00:04.720"/>
-    <entry producer="producer18" in="00:00:00.000" out="00:00:03.960"/>
+    <blank length="00:00:09.640"/>
+    <entry producer="producer12" in="00:00:00.000" out="00:00:03.960"/>
+    <entry producer="producer13" in="00:00:00.000" out="00:00:03.840"/>
+    <entry producer="producer14" in="00:00:00.000" out="00:00:03.960"/>
+    <entry producer="producer15" in="00:00:00.000" out="00:00:02.400"/>
+    <entry producer="producer16" in="00:00:00.000" out="00:00:03.560"/>
+    <entry producer="producer17" in="00:00:00.000" out="00:00:04.520"/>
+    <entry producer="producer18" in="00:00:00.000" out="00:00:04.720"/>
     <entry producer="producer19" in="00:00:00.000" out="00:00:03.960"/>
+    <entry producer="producer20" in="00:00:00.000" out="00:00:03.960"/>
     <filter id="filter21">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.2.audio_level.</property>
@@ -833,7 +864,103 @@ but none prevailed.</property>
       <property name="shotcut:hiddenPosition">post</property>
     </filter>
   </playlist>
-  <tractor id="tractor0" title="Shotcut version 26.11.15" in="00:00:00.000" out="00:00:45.040">
+  <producer id="producer21" in="00:00:00.000" out="03:59:59.960">
+    <property name="length">04:00:00.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">/home/kevkevplays/GitHub/interactive-media-repository/video production activity/imageForAlwaysOn.jpg</property>
+    <property name="ttl">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="seekable">1</property>
+    <property name="format">1</property>
+    <property name="meta.media.width">510</property>
+    <property name="meta.media.height">680</property>
+    <property name="mlt_service">qimage</property>
+    <property name="creation_time">2026-11-24T22:31:14</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="shotcut:caption">imageForAlwaysOn.jpg</property>
+    <property name="shotcut:hash">a4b1224a785de4494e7a4264108499c4</property>
+    <property name="ignore_points">0</property>
+    <property name="xml">was here</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter11" in="00:00:03.960" out="00:00:39.120">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">1690.66 19.7403 210 280 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
+  </producer>
+  <playlist id="playlist2">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V3</property>
+    <blank length="00:00:09.640"/>
+    <entry producer="producer21" in="00:00:03.960" out="00:00:39.120"/>
+    <filter id="filter22">
+      <property name="iec_scale">1</property>
+      <property name="prefix">meta.audio.track.3.audio_level.</property>
+      <property name="mlt_service">audiolevel</property>
+      <property name="shotcut:filter">audioLevel</property>
+      <property name="shotcut:hidden">1</property>
+      <property name="shotcut:hiddenPosition">post</property>
+    </filter>
+  </playlist>
+  <producer id="producer22" in="00:00:00.000" out="03:59:59.960">
+    <property name="length">04:00:00.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">/home/kevkevplays/GitHub/interactive-media-repository/video production activity/scawwyFirebreathingDwagon.png</property>
+    <property name="ttl">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="seekable">1</property>
+    <property name="format">2</property>
+    <property name="meta.media.width">1024</property>
+    <property name="meta.media.height">1024</property>
+    <property name="mlt_service">qimage</property>
+    <property name="creation_time">2026-11-24T20:32:10</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="shotcut:caption">scawwyFirebreathingDwagon.png</property>
+    <property name="shotcut:hash">ea5d5bf3bf92bf4ebc1fbcee82901d2c</property>
+    <property name="ignore_points">0</property>
+    <property name="xml">was here</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter23" out="00:00:03.520">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">00:00:01.440=-360;00:00:03.480=-18.7669</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">00:00:00.000=870 450 180 180 1;00:00:01.000=420 0 1080 1080 1;00:00:01.080=670 250 580 580 1;00:00:01.760=1347.57 68.5424 468.525 468.525 1;00:00:03.520=870 450 180 180 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
+  </producer>
+  <playlist id="playlist3">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V4</property>
+    <blank length="00:00:24.000"/>
+    <entry producer="producer22" in="00:00:00.000" out="00:00:03.520"/>
+    <filter id="filter24">
+      <property name="iec_scale">1</property>
+      <property name="prefix">meta.audio.track.4.audio_level.</property>
+      <property name="mlt_service">audiolevel</property>
+      <property name="shotcut:filter">audioLevel</property>
+      <property name="shotcut:hidden">1</property>
+      <property name="shotcut:hiddenPosition">post</property>
+    </filter>
+  </playlist>
+  <tractor id="tractor0" title="Shotcut version 26.11.15" in="00:00:00.000" out="00:01:35.040">
     <property name="shotcut:colorTransfer">sdr</property>
     <property name="shotcut">1</property>
     <property name="shotcut:trackHeaderWidth">150</property>
@@ -841,9 +968,13 @@ but none prevailed.</property>
     <property name="shotcut:projectFolder">1</property>
     <property name="shotcut:processingMode">Native8Cpu</property>
     <property name="shotcut:skipConvert">0</property>
+    <property name="shotcut:scaleFactor">2.51161</property>
+    <property name="shotcut:trackHeight">32</property>
     <track producer="background"/>
     <track producer="playlist0"/>
     <track producer="playlist1"/>
+    <track producer="playlist2"/>
+    <track producer="playlist3"/>
     <transition id="transition0">
       <property name="a_track">0</property>
       <property name="b_track">1</property>
@@ -865,6 +996,52 @@ but none prevailed.</property>
       <property name="disable">0</property>
     </transition>
     <transition id="transition2">
+      <property name="a_track">1</property>
+      <property name="b_track">3</property>
+      <property name="compositing">0</property>
+      <property name="distort">0</property>
+      <property name="rotate_center">0</property>
+      <property name="mlt_service">qtblend</property>
+      <property name="threads">0</property>
+      <property name="disable">0</property>
+    </transition>
+    <transition id="transition3">
+      <property name="a_track">1</property>
+      <property name="b_track">4</property>
+      <property name="compositing">0</property>
+      <property name="distort">0</property>
+      <property name="rotate_center">0</property>
+      <property name="mlt_service">qtblend</property>
+      <property name="threads">0</property>
+      <property name="disable">0</property>
+    </transition>
+    <transition id="transition4">
+      <property name="a_track">0</property>
+      <property name="b_track">4</property>
+      <property name="duck_threshold">0</property>
+      <property name="duck_attenuation">-12</property>
+      <property name="duck_level">0</property>
+      <property name="duck_fade_in">1500</property>
+      <property name="duck_fade_out">250</property>
+      <property name="prefix">meta.audio.track.4.</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition id="transition5">
+      <property name="a_track">0</property>
+      <property name="b_track">3</property>
+      <property name="duck_threshold">0</property>
+      <property name="duck_attenuation">-12</property>
+      <property name="duck_level">0</property>
+      <property name="duck_fade_in">1500</property>
+      <property name="duck_fade_out">250</property>
+      <property name="prefix">meta.audio.track.3.</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition id="transition6">
       <property name="a_track">0</property>
       <property name="b_track">2</property>
       <property name="duck_threshold">0</property>
@@ -877,7 +1054,7 @@ but none prevailed.</property>
       <property name="always_active">1</property>
       <property name="sum">1</property>
     </transition>
-    <transition id="transition3">
+    <transition id="transition7">
       <property name="a_track">0</property>
       <property name="b_track">1</property>
       <property name="duck_threshold">0</property>
