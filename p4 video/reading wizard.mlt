@@ -335,7 +335,7 @@
     <property name="xml">was here</property>
   </producer>
   <playlist id="main_bin" title="Shotcut version 26.11.15">
-    <property name="shotcut:colorTransfer"></property>
+    <property name="shotcut:colorTransfer">sdr</property>
     <property name="shotcut:projectAudioChannels">2</property>
     <property name="shotcut:projectFolder">0</property>
     <property name="shotcut:processingMode">Native8Cpu</property>
@@ -363,6 +363,38 @@
   </producer>
   <playlist id="background">
     <entry producer="black" in="00:00:00.000" out="00:01:21.567"/>
+  </playlist>
+  <producer id="producer7" in="00:00:00.000" out="03:59:59.967">
+    <property name="length">04:00:00.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">meet_template.png</property>
+    <property name="ttl">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="seekable">1</property>
+    <property name="format">2</property>
+    <property name="meta.media.width">2560</property>
+    <property name="meta.media.height">1440</property>
+    <property name="mlt_service">qimage</property>
+    <property name="creation_time">2026-12-03T21:13:14</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="shotcut:caption">meet_template.png</property>
+    <property name="shotcut:hash">b44ec8affdaa4015ea2ba528cf152a5e</property>
+    <property name="ignore_points">0</property>
+    <property name="xml">was here</property>
+  </producer>
+  <playlist id="playlist2">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V1</property>
+    <entry producer="producer7" in="00:00:00.000" out="00:01:21.567"/>
+    <filter id="filter22">
+      <property name="iec_scale">1</property>
+      <property name="prefix">meta.audio.track.1.audio_level.</property>
+      <property name="mlt_service">audiolevel</property>
+      <property name="shotcut:filter">audioLevel</property>
+      <property name="shotcut:hidden">1</property>
+      <property name="shotcut:hiddenPosition">post</property>
+    </filter>
   </playlist>
   <chain id="chain4" out="00:04:45.200">
     <property name="length">00:04:45.233</property>
@@ -424,7 +456,7 @@
     <filter id="filter0" in="00:00:13.233" out="00:00:28.400">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
-      <property name="color">#ff000000</property>
+      <property name="color">#00000000</property>
       <property name="radius">0</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
@@ -506,7 +538,7 @@
     <filter id="filter2" in="00:01:19.567" out="00:01:22.933">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
-      <property name="color">#ff000000</property>
+      <property name="color">#00000000</property>
       <property name="radius">0</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
@@ -586,7 +618,7 @@
     <filter id="filter4" in="00:00:39.833" out="00:00:48.600">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
-      <property name="color">#ff000000</property>
+      <property name="color">#00000000</property>
       <property name="radius">0</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
@@ -666,7 +698,7 @@
     <filter id="filter6" in="00:02:22.533" out="00:02:24.333">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
-      <property name="color">#ff000000</property>
+      <property name="color">#00000000</property>
       <property name="radius">0</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
@@ -688,7 +720,7 @@
   </chain>
   <playlist id="playlist0">
     <property name="shotcut:video">1</property>
-    <property name="shotcut:name">V1</property>
+    <property name="shotcut:name">V2</property>
     <entry producer="chain4" in="00:00:13.233" out="00:00:28.400"/>
     <blank length="00:00:36.567"/>
     <entry producer="chain5" in="00:01:19.567" out="00:01:22.933"/>
@@ -697,7 +729,7 @@
     <entry producer="chain7" in="00:02:22.533" out="00:02:24.333"/>
     <filter id="filter8">
       <property name="iec_scale">1</property>
-      <property name="prefix">meta.audio.track.1.audio_level.</property>
+      <property name="prefix">meta.audio.track.2.audio_level.</property>
       <property name="mlt_service">audiolevel</property>
       <property name="shotcut:filter">audioLevel</property>
       <property name="shotcut:hidden">1</property>
@@ -764,10 +796,12 @@
     <filter id="filter9" in="00:02:39.100" out="00:02:42.233">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
-      <property name="color">#ff000000</property>
+      <property name="color">#00000000</property>
       <property name="radius">0</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
     </filter>
     <filter id="filter10" in="00:02:39.100" out="00:02:42.233">
       <property name="background">color:#00000000</property>
@@ -844,7 +878,7 @@
     <filter id="filter11" in="00:02:33.667" out="00:02:35.767">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
-      <property name="color">#ff000000</property>
+      <property name="color">#00000000</property>
       <property name="radius">0</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
@@ -924,7 +958,7 @@
     <filter id="filter13" in="00:03:07.867" out="00:03:20.533">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
-      <property name="color">#ff000000</property>
+      <property name="color">#00000000</property>
       <property name="radius">0</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
@@ -1006,7 +1040,7 @@
     <filter id="filter15" in="00:03:41.467" out="00:03:53.900">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
-      <property name="color">#ff000000</property>
+      <property name="color">#00000000</property>
       <property name="radius">0</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
@@ -1049,9 +1083,9 @@
       <property name="duck_fade_in">1500</property>
       <property name="duck_fade_out">250</property>
       <property name="prefix"></property>
+      <property name="mlt_service">mix</property>
       <property name="start">-2</property>
       <property name="accepts_blanks">1</property>
-      <property name="mlt_service">mix</property>
     </transition>
   </tractor>
   <chain id="chain12" out="00:04:45.200">
@@ -1114,7 +1148,7 @@
     <filter id="filter17" in="00:04:11.167" out="00:04:21.167">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
-      <property name="color">#ff000000</property>
+      <property name="color">#00000000</property>
       <property name="radius">0</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
@@ -1196,7 +1230,7 @@
     <filter id="filter19" in="00:04:36.367" out="00:04:41.500">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
-      <property name="color">#ff000000</property>
+      <property name="color">#00000000</property>
       <property name="radius">0</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
@@ -1218,7 +1252,7 @@
   </chain>
   <playlist id="playlist1">
     <property name="shotcut:video">1</property>
-    <property name="shotcut:name">V2</property>
+    <property name="shotcut:name">V3</property>
     <blank length="00:00:05.567"/>
     <entry producer="chain8" in="00:02:39.100" out="00:02:42.233"/>
     <blank length="00:00:06.467"/>
@@ -1232,38 +1266,6 @@
     <blank length="00:00:11.233"/>
     <entry producer="chain13" in="00:04:36.367" out="00:04:41.500"/>
     <filter id="filter21">
-      <property name="iec_scale">1</property>
-      <property name="prefix">meta.audio.track.2.audio_level.</property>
-      <property name="mlt_service">audiolevel</property>
-      <property name="shotcut:filter">audioLevel</property>
-      <property name="shotcut:hidden">1</property>
-      <property name="shotcut:hiddenPosition">post</property>
-    </filter>
-  </playlist>
-  <producer id="producer7" in="00:00:00.000" out="03:59:59.967">
-    <property name="length">04:00:00.000</property>
-    <property name="eof">pause</property>
-    <property name="resource">meet_template.png</property>
-    <property name="ttl">1</property>
-    <property name="aspect_ratio">1</property>
-    <property name="meta.media.progressive">1</property>
-    <property name="seekable">1</property>
-    <property name="format">2</property>
-    <property name="meta.media.width">2560</property>
-    <property name="meta.media.height">1440</property>
-    <property name="mlt_service">qimage</property>
-    <property name="creation_time">2026-12-03T21:13:14</property>
-    <property name="shotcut:skipConvert">0</property>
-    <property name="shotcut:caption">meet_template.png</property>
-    <property name="shotcut:hash">b44ec8affdaa4015ea2ba528cf152a5e</property>
-    <property name="ignore_points">0</property>
-    <property name="xml">was here</property>
-  </producer>
-  <playlist id="playlist2">
-    <property name="shotcut:video">1</property>
-    <property name="shotcut:name">V3</property>
-    <entry producer="producer7" in="00:00:00.000" out="00:01:21.567"/>
-    <filter id="filter22">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.3.audio_level.</property>
       <property name="mlt_service">audiolevel</property>
@@ -1353,17 +1355,18 @@
     </filter>
   </playlist>
   <tractor id="tractor1" title="Shotcut version 26.11.15" in="00:00:00.000" out="00:01:21.567">
-    <property name="shotcut:colorTransfer"></property>
+    <property name="shotcut:colorTransfer">sdr</property>
     <property name="shotcut">1</property>
     <property name="shotcut:scaleFactor">0.691472</property>
     <property name="shotcut:projectAudioChannels">2</property>
     <property name="shotcut:projectFolder">0</property>
     <property name="shotcut:processingMode">Native8Cpu</property>
     <property name="shotcut:trackHeight">23</property>
+    <property name="shotcut:skipConvert">0</property>
     <track producer="background"/>
+    <track producer="playlist2"/>
     <track producer="playlist0"/>
     <track producer="playlist1"/>
-    <track producer="playlist2"/>
     <track producer="playlist3" hide="video"/>
     <transition id="transition2">
       <property name="a_track">0</property>
@@ -1395,7 +1398,7 @@
       <property name="1">normal</property>
       <property name="disable">0</property>
     </transition>
-    <transition id="transition5">
+    <transition id="transition6">
       <property name="a_track">0</property>
       <property name="b_track">3</property>
       <property name="duck_threshold">0</property>
@@ -1407,10 +1410,8 @@
       <property name="mlt_service">mix</property>
       <property name="always_active">1</property>
       <property name="sum">1</property>
-      <property name="shotcut:duck_threshold">-12</property>
-      <property name="shotcut:duck_enabled">0</property>
     </transition>
-    <transition id="transition6">
+    <transition id="transition7">
       <property name="a_track">0</property>
       <property name="b_track">2</property>
       <property name="duck_threshold">0</property>
@@ -1423,7 +1424,7 @@
       <property name="always_active">1</property>
       <property name="sum">1</property>
     </transition>
-    <transition id="transition7">
+    <transition id="transition5">
       <property name="a_track">0</property>
       <property name="b_track">1</property>
       <property name="duck_threshold">0</property>
@@ -1435,6 +1436,8 @@
       <property name="mlt_service">mix</property>
       <property name="always_active">1</property>
       <property name="sum">1</property>
+      <property name="shotcut:duck_threshold">-12</property>
+      <property name="shotcut:duck_enabled">0</property>
     </transition>
     <transition id="transition8">
       <property name="a_track">0</property>
