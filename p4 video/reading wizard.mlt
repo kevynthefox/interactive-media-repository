@@ -490,6 +490,31 @@ background by google meet</property>
     <property name="meta.media.progressive">1</property>
     <property name="shotcut:caption">right_idleAndBlown.mkv</property>
     <property name="xml">was here</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter5" in="00:00:07.567" out="00:00:09.533">
+      <property name="rect">1589 148 666 1172 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
+    </filter>
+    <filter id="filter6" in="00:00:07.567" out="00:00:09.533">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">-440 -76 2783 1565.44 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
   </chain>
   <chain id="chain4" out="00:03:17.200">
     <property name="length">00:03:17.233</property>
@@ -608,6 +633,30 @@ background by google meet</property>
       <property name="speed_map">00:00:00.000|=0</property>
       <property name="speed">0</property>
     </link>
+    <filter id="filter7" in="00:00:09.667" out="00:00:19.867">
+      <property name="rect">1589 148 666 1172 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
+    </filter>
+    <filter id="filter8" in="00:00:09.667" out="00:00:19.867">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">-440 -76 2783 1565.44 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
   </chain>
   <chain id="chain7" out="00:03:17.200">
     <property name="length">00:03:17.233</property>
@@ -664,6 +713,31 @@ background by google meet</property>
     <property name="meta.media.progressive">1</property>
     <property name="shotcut:caption">right_idleAndBlown.mkv</property>
     <property name="xml">was here</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter9" in="00:01:55.167" out="00:01:56.667">
+      <property name="rect">1589 148 666 1172 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
+    </filter>
+    <filter id="filter10" in="00:01:55.167" out="00:01:56.667">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">-440 -76 2783 1565.44 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
   </chain>
   <chain id="chain8" out="00:03:17.200">
     <property name="length">00:03:17.233</property>
@@ -720,6 +794,31 @@ background by google meet</property>
     <property name="meta.media.progressive">1</property>
     <property name="shotcut:caption">right_idleAndBlown.mkv</property>
     <property name="xml">was here</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter11" in="00:02:08.400" out="00:02:14.300">
+      <property name="rect">1589 148 666 1172 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
+    </filter>
+    <filter id="filter12" in="00:02:08.400" out="00:02:14.300">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">-440 -76 2783 1565.44 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
   </chain>
   <chain id="chain9" out="00:03:17.200">
     <property name="length">00:03:17.233</property>
@@ -776,6 +875,31 @@ background by google meet</property>
     <property name="meta.media.progressive">1</property>
     <property name="shotcut:caption">right_idleAndBlown.mkv</property>
     <property name="xml">was here</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter13" in="00:02:14.333" out="00:02:26.233">
+      <property name="rect">1589 148 666 1172 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
+    </filter>
+    <filter id="filter14" in="00:02:14.333" out="00:02:26.233">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">-440 -76 2783 1565.44 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
   </chain>
   <chain id="chain10" out="00:03:17.200">
     <property name="length">00:03:17.233</property>
@@ -832,6 +956,31 @@ background by google meet</property>
     <property name="meta.media.progressive">1</property>
     <property name="shotcut:caption">right_idleAndBlown.mkv</property>
     <property name="xml">was here</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter15" in="00:02:26.267" out="00:02:26.700">
+      <property name="rect">1589 148 666 1172 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
+    </filter>
+    <filter id="filter16" in="00:02:26.267" out="00:02:26.700">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">-440 -76 2783 1565.44 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
   </chain>
   <chain id="chain11" out="00:03:17.200">
     <property name="length">00:03:17.233</property>
@@ -888,6 +1037,31 @@ background by google meet</property>
     <property name="meta.media.variable_frame_rate">1</property>
     <property name="meta.media.top_field_first">0</property>
     <property name="meta.media.progressive">1</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter17" in="00:02:49.000" out="00:02:53.233">
+      <property name="rect">1589 148 666 1172 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
+    </filter>
+    <filter id="filter18" in="00:02:49.000" out="00:02:53.233">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">-440 -76 2783 1565.44 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
   </chain>
   <chain id="chain12" out="00:03:17.200">
     <property name="length">00:03:17.233</property>
@@ -944,6 +1118,31 @@ background by google meet</property>
     <property name="meta.media.progressive">1</property>
     <property name="shotcut:caption">right_idleAndBlown.mkv</property>
     <property name="xml">was here</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter19" in="00:02:55.933" out="00:03:13.367">
+      <property name="rect">1589 148 666 1172 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
+    </filter>
+    <filter id="filter20" in="00:02:55.933" out="00:03:13.367">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">-440 -76 2783 1565.44 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
   </chain>
   <chain id="chain13" out="03:59:59.967">
     <property name="length">04:00:00.000</property>
@@ -1008,7 +1207,7 @@ background by google meet</property>
       <property name="speed_map">00:00:01.067|=0</property>
       <property name="speed">0</property>
     </link>
-    <filter id="filter11" in="00:02:22.533" out="00:02:28.133">
+    <filter id="filter21" in="00:02:22.533" out="00:02:28.133">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -1016,7 +1215,7 @@ background by google meet</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
     </filter>
-    <filter id="filter12" in="00:02:22.533" out="00:02:28.133">
+    <filter id="filter23" in="00:02:22.533" out="00:02:28.133">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -1046,7 +1245,7 @@ background by google meet</property>
     <entry producer="chain12" in="00:02:55.933" out="00:03:13.367"/>
     <blank length="00:00:01.333"/>
     <entry producer="chain13" in="00:02:22.533" out="00:02:28.133"/>
-    <filter id="filter13">
+    <filter id="filter24">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.2.audio_level.</property>
       <property name="mlt_service">audiolevel</property>
@@ -1191,7 +1390,7 @@ background by google meet</property>
     <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter16" in="00:02:39.867" out="00:02:41.833">
+    <filter id="filter25" in="00:02:39.867" out="00:02:41.833">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -1201,7 +1400,7 @@ background by google meet</property>
       <property name="shotcut:animIn">0</property>
       <property name="shotcut:animOut">0</property>
     </filter>
-    <filter id="filter17" in="00:02:39.867" out="00:02:41.833">
+    <filter id="filter26" in="00:02:39.867" out="00:02:41.833">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -1273,7 +1472,7 @@ background by google meet</property>
     <property name="meta.media.top_field_first">0</property>
     <property name="meta.media.progressive">1</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter18" in="00:02:41.867" out="00:02:41.867">
+    <filter id="filter27" in="00:02:41.867" out="00:02:41.867">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -1283,7 +1482,7 @@ background by google meet</property>
       <property name="shotcut:animIn">0</property>
       <property name="shotcut:animOut">0</property>
     </filter>
-    <filter id="filter19" in="00:02:41.867" out="00:02:41.867">
+    <filter id="filter28" in="00:02:41.867" out="00:02:41.867">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -1354,7 +1553,7 @@ background by google meet</property>
     <property name="meta.media.progressive">1</property>
     <property name="shotcut:caption">left_idleAndwizzedOn.mkv</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter5" in="00:00:46.433" out="00:00:53.233">
+    <filter id="filter29" in="00:00:46.433" out="00:00:53.233">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -1362,7 +1561,7 @@ background by google meet</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
     </filter>
-    <filter id="filter6" in="00:00:46.433" out="00:00:53.233">
+    <filter id="filter30" in="00:00:46.433" out="00:00:53.233">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -1434,7 +1633,7 @@ background by google meet</property>
     <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter23" in="00:02:33.667" out="00:02:34.767">
+    <filter id="filter31" in="00:02:33.667" out="00:02:34.767">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -1442,7 +1641,7 @@ background by google meet</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
     </filter>
-    <filter id="filter24" in="00:02:33.667" out="00:02:34.767">
+    <filter id="filter32" in="00:02:33.667" out="00:02:34.767">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -1520,7 +1719,7 @@ background by google meet</property>
       <property name="speed_map">00:00:00.000|=0</property>
       <property name="speed">0</property>
     </link>
-    <filter id="filter25" in="00:02:35.667" out="00:02:45.633">
+    <filter id="filter33" in="00:02:35.667" out="00:02:45.633">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -1528,7 +1727,7 @@ background by google meet</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
     </filter>
-    <filter id="filter26" in="00:02:35.667" out="00:02:45.633">
+    <filter id="filter34" in="00:02:35.667" out="00:02:45.633">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -1599,7 +1798,7 @@ background by google meet</property>
     <property name="meta.media.progressive">1</property>
     <property name="shotcut:caption">left_idleAndwizzedOn.mkv</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter7" in="00:01:07.400" out="00:01:26.067">
+    <filter id="filter35" in="00:01:07.400" out="00:01:26.067">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -1607,7 +1806,7 @@ background by google meet</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
     </filter>
-    <filter id="filter8" in="00:01:07.400" out="00:01:26.067">
+    <filter id="filter36" in="00:01:07.400" out="00:01:26.067">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -1679,7 +1878,7 @@ background by google meet</property>
     <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter33" in="00:04:11.167" out="00:04:21.167">
+    <filter id="filter39" in="00:04:11.167" out="00:04:21.167">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -1698,7 +1897,7 @@ background by google meet</property>
       <property name="top">148</property>
       <property name="bottom">120</property>
     </filter>
-    <filter id="filter34" in="00:04:11.167" out="00:04:21.133">
+    <filter id="filter40" in="00:04:11.167" out="00:04:21.133">
       <property name="rect">545 89 725 1260 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -1763,7 +1962,7 @@ background by google meet</property>
     <property name="meta.media.top_field_first">0</property>
     <property name="meta.media.progressive">1</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter9" out="00:00:11.700">
+    <filter id="filter41" out="00:00:11.700">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -1771,7 +1970,7 @@ background by google meet</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
     </filter>
-    <filter id="filter10" out="00:00:11.700">
+    <filter id="filter42" out="00:00:11.700">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -1843,7 +2042,7 @@ background by google meet</property>
     <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter14" in="00:04:25.100" out="00:04:41.367">
+    <filter id="filter43" in="00:04:25.100" out="00:04:41.367">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -1851,7 +2050,7 @@ background by google meet</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
     </filter>
-    <filter id="filter15" in="00:04:25.100" out="00:04:41.367">
+    <filter id="filter44" in="00:04:25.100" out="00:04:41.367">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -1880,7 +2079,7 @@ background by google meet</property>
     <entry producer="chain21" in="00:04:11.167" out="00:04:21.133"/>
     <entry producer="chain22" in="00:00:00.000" out="00:00:11.700"/>
     <entry producer="chain23" in="00:04:35.733" out="00:04:41.367"/>
-    <filter id="filter39">
+    <filter id="filter45">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.3.audio_level.</property>
       <property name="mlt_service">audiolevel</property>
@@ -1908,7 +2107,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter20" out="00:00:05.433">
+    <filter id="filter46" out="00:00:05.433">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -1928,7 +2127,7 @@ background by google meet</property>
     <property name="shotcut:name">V4</property>
     <blank length="00:01:10.467"/>
     <entry producer="producer5" in="00:00:00.000" out="00:00:05.433"/>
-    <filter id="filter21">
+    <filter id="filter47">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.4.audio_level.</property>
       <property name="mlt_service">audiolevel</property>
@@ -1999,7 +2198,7 @@ background by google meet</property>
     <property name="shotcut:name">A1</property>
     <blank length="00:00:17.333"/>
     <entry producer="chain24" in="00:00:00.000" out="00:00:10.767"/>
-    <filter id="filter40">
+    <filter id="filter48">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.5.audio_level.</property>
       <property name="mlt_service">audiolevel</property>
@@ -2026,7 +2225,7 @@ background by google meet</property>
     <property name="shotcut:hash">4017bd4e459edf5692e008f7c076add6</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
-    <filter id="filter41" out="00:00:00.267">
+    <filter id="filter49" out="00:00:00.267">
       <property name="rect">0 0 2560 261 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2053,7 +2252,7 @@ background by google meet</property>
     <property name="shotcut:hash">4017bd4e459edf5692e008f7c076add6</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
-    <filter id="filter42" out="00:00:00.533">
+    <filter id="filter50" out="00:00:00.533">
       <property name="rect">0 0 2560 362 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2082,7 +2281,7 @@ background by google meet</property>
     <property name="shotcut:hash">4017bd4e459edf5692e008f7c076add6</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
-    <filter id="filter43" in="00:00:00.067" out="00:00:05.500">
+    <filter id="filter51" in="00:00:00.067" out="00:00:05.500">
       <property name="rect">0 0 2560 636 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2110,7 +2309,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter44" in="00:00:00.067" out="00:00:00.533">
+    <filter id="filter52" in="00:00:00.067" out="00:00:00.533">
       <property name="rect">0 0 2560 1091 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2138,7 +2337,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter45" in="00:00:00.067" out="00:00:00.533">
+    <filter id="filter53" in="00:00:00.067" out="00:00:00.533">
       <property name="rect">0 0 2560 1179 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2203,7 +2402,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">6ba57402-48ba-4d54-9c65-e90504d63be8.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter46" out="00:00:00.133">
+    <filter id="filter54" out="00:00:00.133">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2236,7 +2435,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">a653395e-9401-4f36-b0e3-1e08268a7eed.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter47" out="00:00:00.133">
+    <filter id="filter55" out="00:00:00.133">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2269,7 +2468,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">4fa5d455-7bda-444b-91e3-242f6ed5a756.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter48" out="00:00:00.133">
+    <filter id="filter56" out="00:00:00.133">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2303,7 +2502,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter49" out="00:00:00.133">
+    <filter id="filter57" out="00:00:00.133">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2337,7 +2536,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter50" out="00:00:02.767">
+    <filter id="filter58" out="00:00:03.267">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2370,7 +2569,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter51" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter59" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2384,7 +2583,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter52" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter60" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2411,7 +2610,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter53" out="00:00:00.100">
+    <filter id="filter61" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2425,7 +2624,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter54" out="00:00:00.100">
+    <filter id="filter62" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2452,7 +2651,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter55" out="00:00:00.100">
+    <filter id="filter63" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2466,7 +2665,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter56" out="00:00:00.100">
+    <filter id="filter64" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2493,7 +2692,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter57" out="00:00:00.100">
+    <filter id="filter65" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2507,7 +2706,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter58" out="00:00:00.100">
+    <filter id="filter66" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2534,7 +2733,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter59" out="00:00:00.100">
+    <filter id="filter67" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2548,7 +2747,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter60" out="00:00:00.100">
+    <filter id="filter68" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2575,7 +2774,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter61" out="00:00:00.100">
+    <filter id="filter69" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2589,7 +2788,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter62" out="00:00:00.100">
+    <filter id="filter70" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2616,7 +2815,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter63" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter71" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2630,7 +2829,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter64" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter72" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2657,7 +2856,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter65" out="00:00:00.100">
+    <filter id="filter73" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2671,7 +2870,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter66" out="00:00:00.100">
+    <filter id="filter74" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2698,7 +2897,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter67" out="00:00:00.100">
+    <filter id="filter75" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2712,7 +2911,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter68" out="00:00:00.100">
+    <filter id="filter76" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2739,7 +2938,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter69" out="00:00:00.100">
+    <filter id="filter77" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2753,7 +2952,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter70" out="00:00:00.100">
+    <filter id="filter78" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2780,7 +2979,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter71" out="00:00:00.100">
+    <filter id="filter79" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2794,7 +2993,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter72" out="00:00:00.100">
+    <filter id="filter80" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2821,7 +3020,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter73" out="00:00:00.100">
+    <filter id="filter81" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2835,7 +3034,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter74" out="00:00:00.100">
+    <filter id="filter82" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2862,7 +3061,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter75" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter83" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2876,7 +3075,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter76" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter84" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2903,7 +3102,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter77" out="00:00:00.100">
+    <filter id="filter85" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2917,7 +3116,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter78" out="00:00:00.100">
+    <filter id="filter86" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2944,7 +3143,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter79" out="00:00:00.100">
+    <filter id="filter87" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2958,7 +3157,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter80" out="00:00:00.100">
+    <filter id="filter88" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -2985,7 +3184,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter81" out="00:00:00.100">
+    <filter id="filter89" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -2999,7 +3198,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter82" out="00:00:00.100">
+    <filter id="filter90" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3026,7 +3225,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter83" out="00:00:00.100">
+    <filter id="filter91" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3040,7 +3239,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter84" out="00:00:00.100">
+    <filter id="filter92" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3067,7 +3266,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter85" out="00:00:00.100">
+    <filter id="filter93" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3081,7 +3280,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter86" out="00:00:00.100">
+    <filter id="filter94" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3108,7 +3307,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter87" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter95" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3122,7 +3321,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter88" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter96" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3149,7 +3348,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter89" out="00:00:00.100">
+    <filter id="filter97" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3163,7 +3362,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter90" out="00:00:00.100">
+    <filter id="filter98" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3190,7 +3389,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter91" out="00:00:00.100">
+    <filter id="filter99" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3204,7 +3403,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter92" out="00:00:00.100">
+    <filter id="filter100" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3231,7 +3430,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter93" out="00:00:00.100">
+    <filter id="filter101" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3245,7 +3444,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter94" out="00:00:00.100">
+    <filter id="filter102" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3272,7 +3471,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter95" out="00:00:00.100">
+    <filter id="filter103" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3286,7 +3485,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter96" out="00:00:00.100">
+    <filter id="filter104" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3313,7 +3512,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter97" out="00:00:00.100">
+    <filter id="filter105" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3327,7 +3526,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter98" out="00:00:00.100">
+    <filter id="filter106" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3354,7 +3553,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter99" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter107" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3368,7 +3567,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter100" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter108" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3395,7 +3594,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter101" out="00:00:00.100">
+    <filter id="filter109" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3409,7 +3608,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter102" out="00:00:00.100">
+    <filter id="filter110" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3436,7 +3635,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter103" out="00:00:00.100">
+    <filter id="filter111" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3450,7 +3649,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter104" out="00:00:00.100">
+    <filter id="filter112" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3477,7 +3676,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter105" out="00:00:00.100">
+    <filter id="filter113" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3491,7 +3690,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter106" out="00:00:00.100">
+    <filter id="filter114" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3518,7 +3717,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter107" out="00:00:00.100">
+    <filter id="filter115" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3532,7 +3731,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter108" out="00:00:00.100">
+    <filter id="filter116" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3559,7 +3758,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter109" out="00:00:00.100">
+    <filter id="filter117" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3573,7 +3772,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter110" out="00:00:00.100">
+    <filter id="filter118" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3600,7 +3799,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter111" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter119" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3614,7 +3813,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter112" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter120" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3641,7 +3840,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter113" out="00:00:00.100">
+    <filter id="filter121" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3655,7 +3854,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter114" out="00:00:00.100">
+    <filter id="filter122" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3682,7 +3881,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter115" out="00:00:00.100">
+    <filter id="filter123" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3696,7 +3895,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter116" out="00:00:00.100">
+    <filter id="filter124" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3723,7 +3922,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter117" out="00:00:00.100">
+    <filter id="filter125" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3737,7 +3936,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter118" out="00:00:00.100">
+    <filter id="filter126" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3764,7 +3963,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter119" out="00:00:00.100">
+    <filter id="filter127" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3778,7 +3977,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter120" out="00:00:00.100">
+    <filter id="filter128" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3805,7 +4004,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter121" out="00:00:00.100">
+    <filter id="filter129" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3819,7 +4018,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter122" out="00:00:00.100">
+    <filter id="filter130" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3846,7 +4045,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter123" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter131" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3860,7 +4059,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter124" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter132" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3887,7 +4086,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter125" out="00:00:00.100">
+    <filter id="filter133" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3901,7 +4100,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter126" out="00:00:00.100">
+    <filter id="filter134" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3928,7 +4127,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter127" out="00:00:00.100">
+    <filter id="filter135" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3942,7 +4141,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter128" out="00:00:00.100">
+    <filter id="filter136" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -3969,7 +4168,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter129" out="00:00:00.100">
+    <filter id="filter137" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -3983,7 +4182,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter130" out="00:00:00.100">
+    <filter id="filter138" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4010,7 +4209,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter131" out="00:00:00.100">
+    <filter id="filter139" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4024,7 +4223,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter132" out="00:00:00.100">
+    <filter id="filter140" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4051,7 +4250,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter133" out="00:00:00.100">
+    <filter id="filter141" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4065,7 +4264,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter134" out="00:00:00.100">
+    <filter id="filter142" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4092,7 +4291,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter135" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter143" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4106,7 +4305,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter136" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter144" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4133,7 +4332,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter137" out="00:00:00.100">
+    <filter id="filter145" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4147,7 +4346,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter138" out="00:00:00.100">
+    <filter id="filter146" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4174,7 +4373,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter139" out="00:00:00.100">
+    <filter id="filter147" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4188,7 +4387,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter140" out="00:00:00.100">
+    <filter id="filter148" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4215,7 +4414,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter141" out="00:00:00.100">
+    <filter id="filter149" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4229,7 +4428,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter142" out="00:00:00.100">
+    <filter id="filter150" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4256,7 +4455,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter143" out="00:00:00.100">
+    <filter id="filter151" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4270,7 +4469,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter144" out="00:00:00.100">
+    <filter id="filter152" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4297,7 +4496,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter145" out="00:00:00.100">
+    <filter id="filter153" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4311,7 +4510,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter146" out="00:00:00.100">
+    <filter id="filter154" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4338,7 +4537,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter147" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter155" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4352,7 +4551,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter148" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter156" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4379,7 +4578,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter149" out="00:00:00.100">
+    <filter id="filter157" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4393,7 +4592,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter150" out="00:00:00.100">
+    <filter id="filter158" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4420,7 +4619,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter151" out="00:00:00.100">
+    <filter id="filter159" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4434,7 +4633,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter152" out="00:00:00.100">
+    <filter id="filter160" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4461,7 +4660,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter153" out="00:00:00.100">
+    <filter id="filter161" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4475,7 +4674,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter154" out="00:00:00.100">
+    <filter id="filter162" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4502,7 +4701,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter155" out="00:00:00.100">
+    <filter id="filter163" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4516,7 +4715,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter156" out="00:00:00.100">
+    <filter id="filter164" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4543,7 +4742,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter157" out="00:00:00.100">
+    <filter id="filter165" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4557,7 +4756,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter158" out="00:00:00.100">
+    <filter id="filter166" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4584,7 +4783,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter159" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter167" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4598,7 +4797,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter160" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter168" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4625,7 +4824,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter161" out="00:00:00.100">
+    <filter id="filter169" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4639,7 +4838,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter162" out="00:00:00.100">
+    <filter id="filter170" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4666,7 +4865,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter163" out="00:00:00.100">
+    <filter id="filter171" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4680,7 +4879,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter164" out="00:00:00.100">
+    <filter id="filter172" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4707,7 +4906,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter165" out="00:00:00.100">
+    <filter id="filter173" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4721,7 +4920,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter166" out="00:00:00.100">
+    <filter id="filter174" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4748,7 +4947,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter167" out="00:00:00.100">
+    <filter id="filter175" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4762,7 +4961,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter168" out="00:00:00.100">
+    <filter id="filter176" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4789,7 +4988,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter169" out="00:00:00.100">
+    <filter id="filter177" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4803,7 +5002,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter170" out="00:00:00.100">
+    <filter id="filter178" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4830,7 +5029,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter171" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter179" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4844,7 +5043,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter172" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter180" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4871,7 +5070,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter173" out="00:00:00.100">
+    <filter id="filter181" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4885,7 +5084,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter174" out="00:00:00.100">
+    <filter id="filter182" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4912,7 +5111,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter175" out="00:00:00.100">
+    <filter id="filter183" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4926,7 +5125,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter176" out="00:00:00.100">
+    <filter id="filter184" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4953,7 +5152,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter177" out="00:00:00.100">
+    <filter id="filter185" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -4967,7 +5166,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter178" out="00:00:00.100">
+    <filter id="filter186" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -4994,7 +5193,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter179" out="00:00:00.100">
+    <filter id="filter187" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5008,7 +5207,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter180" out="00:00:00.100">
+    <filter id="filter188" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5035,7 +5234,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter181" out="00:00:00.100">
+    <filter id="filter189" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5049,7 +5248,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter182" out="00:00:00.100">
+    <filter id="filter190" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5076,7 +5275,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter183" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter191" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5090,7 +5289,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter184" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter192" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5117,7 +5316,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter185" out="00:00:00.100">
+    <filter id="filter193" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5131,7 +5330,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter186" out="00:00:00.100">
+    <filter id="filter194" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5158,7 +5357,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter187" out="00:00:00.100">
+    <filter id="filter195" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5172,7 +5371,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter188" out="00:00:00.100">
+    <filter id="filter196" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5199,7 +5398,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter189" out="00:00:00.100">
+    <filter id="filter197" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5213,7 +5412,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter190" out="00:00:00.100">
+    <filter id="filter198" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5240,7 +5439,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter191" out="00:00:00.100">
+    <filter id="filter199" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5254,7 +5453,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter192" out="00:00:00.100">
+    <filter id="filter200" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5281,7 +5480,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter193" out="00:00:00.100">
+    <filter id="filter201" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5295,7 +5494,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter194" out="00:00:00.100">
+    <filter id="filter202" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5322,7 +5521,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter195" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter203" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5336,7 +5535,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter196" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter204" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5363,7 +5562,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter197" out="00:00:00.100">
+    <filter id="filter205" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5377,7 +5576,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter198" out="00:00:00.100">
+    <filter id="filter206" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5404,7 +5603,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter199" out="00:00:00.100">
+    <filter id="filter207" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5418,7 +5617,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter200" out="00:00:00.100">
+    <filter id="filter208" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5445,7 +5644,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter201" out="00:00:00.100">
+    <filter id="filter209" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5459,7 +5658,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter202" out="00:00:00.100">
+    <filter id="filter210" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5486,7 +5685,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter203" out="00:00:00.100">
+    <filter id="filter211" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5500,7 +5699,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter204" out="00:00:00.100">
+    <filter id="filter212" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5527,7 +5726,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter205" out="00:00:00.100">
+    <filter id="filter213" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5541,7 +5740,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter206" out="00:00:00.100">
+    <filter id="filter214" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5568,7 +5767,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter207" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter215" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5582,7 +5781,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter208" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter216" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5609,7 +5808,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter209" out="00:00:00.100">
+    <filter id="filter217" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5623,7 +5822,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter210" out="00:00:00.100">
+    <filter id="filter218" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5650,7 +5849,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter211" out="00:00:00.100">
+    <filter id="filter219" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5664,7 +5863,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter212" out="00:00:00.100">
+    <filter id="filter220" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5691,7 +5890,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter213" out="00:00:00.100">
+    <filter id="filter221" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5705,7 +5904,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter214" out="00:00:00.100">
+    <filter id="filter222" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5732,7 +5931,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">c34aa065-0c27-44cb-aef8-a2e180d5b3e1.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter215" out="00:00:00.100">
+    <filter id="filter223" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5746,7 +5945,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter216" out="00:00:00.100">
+    <filter id="filter224" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5773,7 +5972,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">f86c57d7-5e81-45ff-a5ee-39d12dc47882.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter217" out="00:00:00.100">
+    <filter id="filter225" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5787,7 +5986,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter218" out="00:00:00.100">
+    <filter id="filter226" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5814,7 +6013,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7c448e7a-072a-46e0-9c73-bfc44e06d12e.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter219" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter227" in="00:00:00.400" out="00:00:00.500">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5828,7 +6027,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter220" in="00:00:00.400" out="00:00:00.500">
+    <filter id="filter228" in="00:00:00.400" out="00:00:00.500">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5855,7 +6054,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">7e942f7e-adb4-4c07-a1e7-bf7d632a2f5c.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter221" out="00:00:00.100">
+    <filter id="filter229" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5869,7 +6068,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter222" out="00:00:00.100">
+    <filter id="filter230" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5896,7 +6095,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">90dd6acd-b660-4337-a5c1-e59c1ddfa857.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter223" out="00:00:00.100">
+    <filter id="filter231" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5910,7 +6109,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter224" out="00:00:00.100">
+    <filter id="filter232" out="00:00:00.100">
       <property name="rect">629 0 1931 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5937,7 +6136,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="shotcut:caption">b558ce53-eb0c-428e-b6e2-1bf79be80332.png</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter225" out="00:00:00.100">
+    <filter id="filter233" out="00:00:00.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5951,7 +6150,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter226" out="00:00:00.100">
+    <filter id="filter234" out="00:00:00.100">
       <property name="rect">520 0 2040 1440 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5979,7 +6178,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter227" out="00:00:03.367">
+    <filter id="filter235" out="00:00:04.867">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5993,7 +6192,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter228" out="00:00:03.367">
+    <filter id="filter236" out="00:00:04.867">
       <property name="start">1</property>
       <property name="level">1</property>
       <property name="mlt_service">brightness</property>
@@ -6001,15 +6200,15 @@ background by google meet</property>
       <property name="alpha">00:00:00.000=0;00:00:00.300=1</property>
       <property name="shotcut:animIn">10</property>
     </filter>
-    <filter id="filter27" out="00:00:03.367">
+    <filter id="filter237" out="00:00:04.867">
       <property name="start">1</property>
       <property name="level">1</property>
       <property name="mlt_service">brightness</property>
       <property name="shotcut:filter">fadeOutBrightness</property>
-      <property name="alpha">00:00:02.600=1;00:00:03.367=0</property>
+      <property name="alpha">00:00:04.100=1;00:00:04.867=0</property>
       <property name="shotcut:animOut">24</property>
     </filter>
-    <filter id="filter229" out="00:00:03.367">
+    <filter id="filter238" out="00:00:04.867">
       <property name="window">75</property>
       <property name="max_gain">20dB</property>
       <property name="level">00:00:00.000=-60;00:00:00.300=0</property>
@@ -6018,10 +6217,10 @@ background by google meet</property>
       <property name="shotcut:filter">fadeInVolume</property>
       <property name="shotcut:animIn">10</property>
     </filter>
-    <filter id="filter28" out="00:00:03.367">
+    <filter id="filter239" out="00:00:04.867">
       <property name="window">75</property>
       <property name="max_gain">20dB</property>
-      <property name="level">00:00:02.600=0;00:00:03.367=-60</property>
+      <property name="level">00:00:04.100=0;00:00:04.867=-60</property>
       <property name="channel_mask">-1</property>
       <property name="mlt_service">volume</property>
       <property name="shotcut:filter">fadeOutVolume</property>
@@ -6039,12 +6238,12 @@ background by google meet</property>
     <entry producer="producer11" in="00:00:00.067" out="00:00:00.533"/>
     <entry producer="producer12" in="00:00:00.467" out="00:00:01.033"/>
     <entry producer="producer13" in="00:00:01.067" out="00:00:03.133"/>
-    <blank length="00:00:03.500"/>
+    <blank length="00:00:01.400"/>
     <entry producer="producer14" in="00:00:00.000" out="00:00:00.133"/>
     <entry producer="producer15" in="00:00:00.000" out="00:00:00.133"/>
     <entry producer="producer16" in="00:00:00.000" out="00:00:00.133"/>
     <entry producer="producer17" in="00:00:00.000" out="00:00:00.133"/>
-    <entry producer="producer18" in="00:00:00.000" out="00:00:02.767"/>
+    <entry producer="producer18" in="00:00:00.000" out="00:00:03.267"/>
     <entry producer="producer19" in="00:00:00.400" out="00:00:00.500"/>
     <entry producer="producer20" in="00:00:00.000" out="00:00:00.100"/>
     <entry producer="producer21" in="00:00:00.000" out="00:00:00.100"/>
@@ -6133,8 +6332,8 @@ background by google meet</property>
     <entry producer="producer104" in="00:00:00.000" out="00:00:00.100"/>
     <entry producer="producer105" in="00:00:00.000" out="00:00:00.100"/>
     <entry producer="producer106" in="00:00:00.000" out="00:00:00.100"/>
-    <entry producer="producer107" in="00:00:00.000" out="00:00:03.367"/>
-    <filter id="filter231">
+    <entry producer="producer107" in="00:00:00.000" out="00:00:04.867"/>
+    <filter id="filter240">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.6.audio_level.</property>
       <property name="mlt_service">audiolevel</property>
@@ -6162,7 +6361,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter232" out="00:00:00.533">
+    <filter id="filter241" out="00:00:00.533">
       <property name="rect">0 1179 2560 261 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -6170,7 +6369,7 @@ background by google meet</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
     </filter>
-    <filter id="filter233" out="00:00:00.533">
+    <filter id="filter242" out="00:00:00.533">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -6204,7 +6403,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter234" in="00:00:00.067" out="00:00:05.533">
+    <filter id="filter243" in="00:00:00.067" out="00:00:05.533">
       <property name="rect">0 1179 2560 261 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -6212,7 +6411,7 @@ background by google meet</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
     </filter>
-    <filter id="filter235" in="00:00:00.067" out="00:00:05.533">
+    <filter id="filter244" in="00:00:00.067" out="00:00:05.533">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -6246,7 +6445,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter236" in="00:00:00.067" out="00:00:00.533">
+    <filter id="filter245" in="00:00:00.067" out="00:00:00.533">
       <property name="rect">0 1179 2560 261 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -6256,7 +6455,7 @@ background by google meet</property>
       <property name="shotcut:animIn">0</property>
       <property name="shotcut:animOut">0</property>
     </filter>
-    <filter id="filter237" in="00:00:00.067" out="00:00:00.533">
+    <filter id="filter246" in="00:00:00.067" out="00:00:00.533">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -6290,7 +6489,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter238" in="00:00:00.067" out="00:00:00.533">
+    <filter id="filter247" in="00:00:00.067" out="00:00:00.533">
       <property name="rect">0 1179 2560 261 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -6300,7 +6499,7 @@ background by google meet</property>
       <property name="shotcut:animIn">0</property>
       <property name="shotcut:animOut">0</property>
     </filter>
-    <filter id="filter239" in="00:00:00.067" out="00:00:00.533">
+    <filter id="filter248" in="00:00:00.067" out="00:00:00.533">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -6328,7 +6527,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="seekable">1</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter240" out="00:00:02.667">
+    <filter id="filter249" out="00:00:02.667">
       <property name="argument">Worry no more with
 READING WIZARD!
 Download the app to
@@ -6456,7 +6655,7 @@ TODAY!</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter241" in="00:00:10.000" out="00:00:16.733">
+    <filter id="filter250" in="00:00:10.000" out="00:00:16.733">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -6470,7 +6669,7 @@ TODAY!</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter242" in="00:00:10.000" out="00:00:16.733">
+    <filter id="filter251" in="00:00:10.000" out="00:00:16.733">
       <property name="start">1</property>
       <property name="level">1</property>
       <property name="mlt_service">brightness</property>
@@ -6478,7 +6677,7 @@ TODAY!</property>
       <property name="alpha">00:00:00.000=0;00:00:03.767=1</property>
       <property name="shotcut:animIn">114</property>
     </filter>
-    <filter id="filter244" in="00:00:10.000" out="00:00:16.733">
+    <filter id="filter252" in="00:00:10.000" out="00:00:16.733">
       <property name="window">75</property>
       <property name="max_gain">20dB</property>
       <property name="level">00:00:00.000=-60;00:00:03.767=0</property>
@@ -6507,7 +6706,7 @@ TODAY!</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter29" in="00:00:18.267" out="00:00:22.533">
+    <filter id="filter253" in="00:00:18.267" out="00:00:22.533">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -6521,7 +6720,7 @@ TODAY!</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter243" in="00:00:18.267" out="00:00:22.533">
+    <filter id="filter254" in="00:00:18.267" out="00:00:22.533">
       <property name="start">1</property>
       <property name="level">1</property>
       <property name="mlt_service">brightness</property>
@@ -6529,7 +6728,7 @@ TODAY!</property>
       <property name="alpha">00:00:02.300=1;00:00:04.267=0</property>
       <property name="shotcut:animOut">60</property>
     </filter>
-    <filter id="filter245" in="00:00:18.267" out="00:00:22.533">
+    <filter id="filter255" in="00:00:18.267" out="00:00:22.533">
       <property name="window">75</property>
       <property name="max_gain">20dB</property>
       <property name="level">00:00:02.300=0;00:00:04.267=-60</property>
@@ -6552,7 +6751,7 @@ TODAY!</property>
     <property name="xml">was here</property>
     <property name="seekable">1</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter246" out="00:00:01.900">
+    <filter id="filter256" out="00:00:01.900">
       <property name="argument">all images and footage made by kevyn carmody.
 background by google meet</property>
       <property name="geometry">0 1080 2560 360 1</property>
@@ -6591,7 +6790,7 @@ background by google meet</property>
     <entry producer="producer114" in="00:00:18.267" out="00:00:22.533"/>
     <blank length="00:00:00.433"/>
     <entry producer="producer115" in="00:00:00.000" out="00:00:01.900"/>
-    <filter id="filter247">
+    <filter id="filter257">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.7.audio_level.</property>
       <property name="mlt_service">audiolevel</property>
@@ -6612,7 +6811,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="seekable">1</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter248" out="00:00:07.867">
+    <filter id="filter258" out="00:00:07.867">
       <property name="argument">Has this ever happened to you?</property>
       <property name="geometry">8 314 2560 360 1</property>
       <property name="family">Sans</property>
@@ -6640,7 +6839,7 @@ background by google meet</property>
     <property name="shotcut:name">V7</property>
     <blank length="00:00:19.433"/>
     <entry producer="producer116" in="00:00:00.000" out="00:00:07.867"/>
-    <filter id="filter249">
+    <filter id="filter259">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.8.audio_level.</property>
       <property name="mlt_service">audiolevel</property>
@@ -6652,7 +6851,7 @@ background by google meet</property>
   <tractor id="tractor1" title="Shotcut version 26.11.15" in="00:00:00.000" out="00:01:16.900">
     <property name="shotcut:colorTransfer">sdr</property>
     <property name="shotcut">1</property>
-    <property name="shotcut:scaleFactor">2.52546</property>
+    <property name="shotcut:scaleFactor">1.65303</property>
     <property name="shotcut:projectAudioChannels">2</property>
     <property name="shotcut:projectFolder">0</property>
     <property name="shotcut:processingMode">Native8Cpu</property>
