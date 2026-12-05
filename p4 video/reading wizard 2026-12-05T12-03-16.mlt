@@ -130,6 +130,162 @@ background by google meet</property>
       <property name="shotcut:pointSize">60</property>
     </filter>
   </producer>
+  <chain id="chain0" out="00:01:27.733">
+    <property name="length">00:01:27.767</property>
+    <property name="eof">pause</property>
+    <property name="resource">left_idleAndwizzedOn.mkv</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="meta.media.nb_streams">2</property>
+    <property name="meta.media.0.stream.type">video</property>
+    <property name="meta.media.0.stream.frame_rate">30</property>
+    <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.width">2560</property>
+    <property name="meta.media.0.codec.height">1440</property>
+    <property name="meta.media.0.codec.rotate">0</property>
+    <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+    <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.colorspace">709</property>
+    <property name="meta.media.0.codec.color_trc">1</property>
+    <property name="meta.media.0.codec.name">h264</property>
+    <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+    <property name="meta.media.0.codec.bit_rate">0</property>
+    <property name="meta.attr.0.stream.DURATION.markup">00:01:27.734000000</property>
+    <property name="meta.media.1.stream.type">audio</property>
+    <property name="meta.media.1.codec.sample_fmt">fltp</property>
+    <property name="meta.media.1.codec.sample_rate">48000</property>
+    <property name="meta.media.1.codec.channels">2</property>
+    <property name="meta.media.1.codec.layout">stereo</property>
+    <property name="meta.media.1.codec.name">vorbis</property>
+    <property name="meta.media.1.codec.long_name">Vorbis</property>
+    <property name="meta.media.1.codec.bit_rate">0</property>
+    <property name="meta.attr.1.stream.DURATION.markup">00:01:27.772000000</property>
+    <property name="meta.attr.ENCODER.markup">Lavf60.16.100</property>
+    <property name="seekable">1</property>
+    <property name="meta.media.sample_aspect_num">1</property>
+    <property name="meta.media.sample_aspect_den">1</property>
+    <property name="format">3</property>
+    <property name="audio_index">1</property>
+    <property name="video_index">0</property>
+    <property name="creation_time">2026-12-05T17:10:09</property>
+    <property name="vstream">0</property>
+    <property name="meta.media.frame_rate_num">30</property>
+    <property name="meta.media.frame_rate_den">1</property>
+    <property name="meta.media.colorspace">709</property>
+    <property name="meta.media.color_trc">1</property>
+    <property name="meta.media.has_b_frames">2</property>
+    <property name="meta.media.width">2560</property>
+    <property name="meta.media.height">1440</property>
+    <property name="meta.media.aspect_ratio">1</property>
+    <property name="meta.media.color_range">mpeg</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="xml">was here</property>
+    <property name="shotcut:hash">bfe91f05aaeb2a87bfc0c35f7627697a</property>
+  </chain>
+  <chain id="chain1" out="00:00:13.300">
+    <property name="length">00:00:13.333</property>
+    <property name="eof">pause</property>
+    <property name="resource">left_smugIdle.mkv</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="meta.media.nb_streams">2</property>
+    <property name="meta.media.0.stream.type">video</property>
+    <property name="meta.media.0.stream.frame_rate">30</property>
+    <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.width">2560</property>
+    <property name="meta.media.0.codec.height">1440</property>
+    <property name="meta.media.0.codec.rotate">0</property>
+    <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+    <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.colorspace">709</property>
+    <property name="meta.media.0.codec.color_trc">1</property>
+    <property name="meta.media.0.codec.name">h264</property>
+    <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+    <property name="meta.media.0.codec.bit_rate">0</property>
+    <property name="meta.attr.0.stream.DURATION.markup">00:00:13.301000000</property>
+    <property name="meta.media.1.stream.type">audio</property>
+    <property name="meta.media.1.codec.sample_fmt">fltp</property>
+    <property name="meta.media.1.codec.sample_rate">48000</property>
+    <property name="meta.media.1.codec.channels">2</property>
+    <property name="meta.media.1.codec.layout">stereo</property>
+    <property name="meta.media.1.codec.name">vorbis</property>
+    <property name="meta.media.1.codec.long_name">Vorbis</property>
+    <property name="meta.media.1.codec.bit_rate">0</property>
+    <property name="meta.attr.1.stream.DURATION.markup">00:00:13.343000000</property>
+    <property name="meta.attr.ENCODER.markup">Lavf60.16.100</property>
+    <property name="seekable">1</property>
+    <property name="meta.media.sample_aspect_num">1</property>
+    <property name="meta.media.sample_aspect_den">1</property>
+    <property name="format">3</property>
+    <property name="audio_index">1</property>
+    <property name="video_index">0</property>
+    <property name="creation_time">2026-12-05T17:43:42</property>
+    <property name="vstream">0</property>
+    <property name="meta.media.frame_rate_num">30</property>
+    <property name="meta.media.frame_rate_den">1</property>
+    <property name="meta.media.colorspace">709</property>
+    <property name="meta.media.color_trc">1</property>
+    <property name="meta.media.has_b_frames">2</property>
+    <property name="meta.media.width">2560</property>
+    <property name="meta.media.height">1440</property>
+    <property name="meta.media.aspect_ratio">1</property>
+    <property name="meta.media.color_range">mpeg</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="xml">was here</property>
+    <property name="shotcut:hash">4f544e1ccd9f9476efa0776345958287</property>
+  </chain>
+  <chain id="chain2" out="00:03:17.200">
+    <property name="length">00:03:17.233</property>
+    <property name="eof">pause</property>
+    <property name="resource">right_idleAndBlown.mkv</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="meta.media.nb_streams">2</property>
+    <property name="meta.media.0.stream.type">video</property>
+    <property name="meta.media.0.stream.frame_rate">30</property>
+    <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.width">2560</property>
+    <property name="meta.media.0.codec.height">1440</property>
+    <property name="meta.media.0.codec.rotate">0</property>
+    <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+    <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.colorspace">709</property>
+    <property name="meta.media.0.codec.color_trc">1</property>
+    <property name="meta.media.0.codec.name">h264</property>
+    <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+    <property name="meta.media.0.codec.bit_rate">0</property>
+    <property name="meta.attr.0.stream.DURATION.markup">00:03:17.201000000</property>
+    <property name="meta.media.1.stream.type">audio</property>
+    <property name="meta.media.1.codec.sample_fmt">fltp</property>
+    <property name="meta.media.1.codec.sample_rate">48000</property>
+    <property name="meta.media.1.codec.channels">2</property>
+    <property name="meta.media.1.codec.layout">stereo</property>
+    <property name="meta.media.1.codec.name">vorbis</property>
+    <property name="meta.media.1.codec.long_name">Vorbis</property>
+    <property name="meta.media.1.codec.bit_rate">0</property>
+    <property name="meta.attr.1.stream.DURATION.markup">00:03:17.243000000</property>
+    <property name="meta.attr.ENCODER.markup">Lavf60.16.100</property>
+    <property name="seekable">1</property>
+    <property name="meta.media.sample_aspect_num">1</property>
+    <property name="meta.media.sample_aspect_den">1</property>
+    <property name="format">3</property>
+    <property name="audio_index">1</property>
+    <property name="video_index">0</property>
+    <property name="creation_time">2026-12-05T17:38:04</property>
+    <property name="vstream">0</property>
+    <property name="meta.media.frame_rate_num">30</property>
+    <property name="meta.media.frame_rate_den">1</property>
+    <property name="meta.media.colorspace">709</property>
+    <property name="meta.media.color_trc">1</property>
+    <property name="meta.media.has_b_frames">2</property>
+    <property name="meta.media.width">2560</property>
+    <property name="meta.media.height">1440</property>
+    <property name="meta.media.aspect_ratio">1</property>
+    <property name="meta.media.color_range">mpeg</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="xml">was here</property>
+    <property name="shotcut:hash">2445dbf208527e4e3a32bbf47b70a85a</property>
+  </chain>
   <playlist id="main_bin" title="Shotcut version 26.11.15">
     <property name="shotcut:colorTransfer">sdr</property>
     <property name="shotcut:projectAudioChannels">2</property>
@@ -141,9 +297,12 @@ background by google meet</property>
     <entry producer="producer2" in="00:00:00.000" out="00:00:03.967"/>
     <entry producer="producer3" in="00:00:00.000" out="00:00:03.967"/>
     <entry producer="producer4" in="00:00:00.000" out="00:00:03.967"/>
+    <entry producer="chain0" in="00:00:00.000" out="00:01:27.733"/>
+    <entry producer="chain1" in="00:00:00.000" out="00:00:13.300"/>
+    <entry producer="chain2" in="00:00:00.000" out="00:03:17.200"/>
   </playlist>
-  <producer id="black" in="00:00:00.000" out="00:01:20.033">
-    <property name="length">00:01:20.067</property>
+  <producer id="black" in="00:00:00.000" out="00:01:19.033">
+    <property name="length">00:01:19.067</property>
     <property name="eof">pause</property>
     <property name="resource">0</property>
     <property name="aspect_ratio">1</property>
@@ -152,7 +311,7 @@ background by google meet</property>
     <property name="set.test_audio">0</property>
   </producer>
   <playlist id="background">
-    <entry producer="black" in="00:00:00.000" out="00:01:20.033"/>
+    <entry producer="black" in="00:00:00.000" out="00:01:19.033"/>
   </playlist>
   <producer id="producer7" in="00:00:00.000" out="03:59:59.967">
     <property name="length">04:00:00.000</property>
@@ -250,7 +409,7 @@ background by google meet</property>
     <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter3" in="00:00:13.233" out="00:00:28.200">
+    <filter id="filter3" in="00:00:13.233" out="00:00:28.133">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -260,7 +419,7 @@ background by google meet</property>
       <property name="shotcut:animIn">0</property>
       <property name="shotcut:animOut">0</property>
     </filter>
-    <filter id="filter4" in="00:00:13.233" out="00:00:28.200">
+    <filter id="filter4" in="00:00:13.233" out="00:00:28.133">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -275,10 +434,10 @@ background by google meet</property>
       <property name="transition.threads">0</property>
     </filter>
   </chain>
-  <chain id="chain7" out="00:04:45.200">
-    <property name="length">00:04:45.233</property>
+  <chain id="chain3" out="00:03:17.200">
+    <property name="length">00:03:17.233</property>
     <property name="eof">pause</property>
-    <property name="resource">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
+    <property name="resource">right_idleAndBlown.mkv</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="meta.media.nb_streams">2</property>
     <property name="meta.media.0.stream.type">video</property>
@@ -294,7 +453,7 @@ background by google meet</property>
     <property name="meta.media.0.codec.name">h264</property>
     <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
     <property name="meta.media.0.codec.bit_rate">0</property>
-    <property name="meta.attr.0.stream.DURATION.markup">00:04:45.168000000</property>
+    <property name="meta.attr.0.stream.DURATION.markup">00:03:17.201000000</property>
     <property name="meta.media.1.stream.type">audio</property>
     <property name="meta.media.1.codec.sample_fmt">fltp</property>
     <property name="meta.media.1.codec.sample_rate">48000</property>
@@ -303,7 +462,7 @@ background by google meet</property>
     <property name="meta.media.1.codec.name">vorbis</property>
     <property name="meta.media.1.codec.long_name">Vorbis</property>
     <property name="meta.media.1.codec.bit_rate">0</property>
-    <property name="meta.attr.1.stream.DURATION.markup">00:04:45.221000000</property>
+    <property name="meta.attr.1.stream.DURATION.markup">00:03:17.243000000</property>
     <property name="meta.attr.ENCODER.markup">Lavf60.16.100</property>
     <property name="seekable">1</property>
     <property name="meta.media.sample_aspect_num">1</property>
@@ -311,7 +470,7 @@ background by google meet</property>
     <property name="format">3</property>
     <property name="audio_index">1</property>
     <property name="video_index">0</property>
-    <property name="creation_time">2026-12-03T19:50:27</property>
+    <property name="creation_time">2026-12-05T17:38:04</property>
     <property name="vstream">0</property>
     <property name="meta.media.frame_rate_num">30</property>
     <property name="meta.media.frame_rate_den">1</property>
@@ -324,23 +483,24 @@ background by google meet</property>
     <property name="meta.media.color_range">mpeg</property>
     <property name="astream">0</property>
     <property name="shotcut:skipConvert">1</property>
+    <property name="xml">was here</property>
+    <property name="shotcut:hash">2445dbf208527e4e3a32bbf47b70a85a</property>
     <property name="meta.media.variable_frame_rate">1</property>
     <property name="meta.media.top_field_first">0</property>
     <property name="meta.media.progressive">1</property>
-    <property name="ignore_points">0</property>
-    <property name="shotcut:hash">7494ceb1a5bf72e1cb245d51902d8b38</property>
-    <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
-    <property name="xml">was here</property>
+    <property name="shotcut:caption">right_idleAndBlown.mkv</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter7" in="00:01:19.567" out="00:01:31.933">
+    <filter id="filter5" in="00:00:14.933" out="00:00:17.400">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
       <property name="radius">0</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
     </filter>
-    <filter id="filter8" in="00:01:19.567" out="00:01:31.933">
+    <filter id="filter6" in="00:00:14.933" out="00:00:17.400">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -355,10 +515,10 @@ background by google meet</property>
       <property name="transition.threads">0</property>
     </filter>
   </chain>
-  <chain id="chain8" out="00:04:45.200">
-    <property name="length">00:04:45.233</property>
+  <chain id="chain4" out="00:03:17.200">
+    <property name="length">00:03:17.233</property>
     <property name="eof">pause</property>
-    <property name="resource">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
+    <property name="resource">right_idleAndBlown.mkv</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="meta.media.nb_streams">2</property>
     <property name="meta.media.0.stream.type">video</property>
@@ -374,7 +534,7 @@ background by google meet</property>
     <property name="meta.media.0.codec.name">h264</property>
     <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
     <property name="meta.media.0.codec.bit_rate">0</property>
-    <property name="meta.attr.0.stream.DURATION.markup">00:04:45.168000000</property>
+    <property name="meta.attr.0.stream.DURATION.markup">00:03:17.201000000</property>
     <property name="meta.media.1.stream.type">audio</property>
     <property name="meta.media.1.codec.sample_fmt">fltp</property>
     <property name="meta.media.1.codec.sample_rate">48000</property>
@@ -383,7 +543,7 @@ background by google meet</property>
     <property name="meta.media.1.codec.name">vorbis</property>
     <property name="meta.media.1.codec.long_name">Vorbis</property>
     <property name="meta.media.1.codec.bit_rate">0</property>
-    <property name="meta.attr.1.stream.DURATION.markup">00:04:45.221000000</property>
+    <property name="meta.attr.1.stream.DURATION.markup">00:03:17.243000000</property>
     <property name="meta.attr.ENCODER.markup">Lavf60.16.100</property>
     <property name="seekable">1</property>
     <property name="meta.media.sample_aspect_num">1</property>
@@ -391,7 +551,7 @@ background by google meet</property>
     <property name="format">3</property>
     <property name="audio_index">1</property>
     <property name="video_index">0</property>
-    <property name="creation_time">2026-12-03T19:50:27</property>
+    <property name="creation_time">2026-12-05T17:38:04</property>
     <property name="vstream">0</property>
     <property name="meta.media.frame_rate_num">30</property>
     <property name="meta.media.frame_rate_den">1</property>
@@ -404,30 +564,280 @@ background by google meet</property>
     <property name="meta.media.color_range">mpeg</property>
     <property name="astream">0</property>
     <property name="shotcut:skipConvert">1</property>
+    <property name="xml">was here</property>
+    <property name="shotcut:hash">2445dbf208527e4e3a32bbf47b70a85a</property>
     <property name="meta.media.variable_frame_rate">1</property>
     <property name="meta.media.top_field_first">0</property>
     <property name="meta.media.progressive">1</property>
-    <property name="ignore_points">0</property>
-    <property name="shotcut:hash">7494ceb1a5bf72e1cb245d51902d8b38</property>
-    <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
-    <property name="xml">was here</property>
+    <property name="shotcut:caption">right_idleAndBlown.mkv</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter9" in="00:00:39.833" out="00:00:48.600">
+    <filter id="filter7" in="00:00:17.533" out="00:00:17.600">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
       <property name="radius">0</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
     </filter>
-    <filter id="filter10" in="00:00:39.833" out="00:00:48.600">
+    <filter id="filter8" in="00:00:17.533" out="00:00:17.600">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
       <property name="transition.fix_rotate_x">0</property>
       <property name="transition.fill">1</property>
       <property name="transition.distort">0</property>
-      <property name="transition.rect">-440 -76 2782.22 1565 1</property>
+      <property name="transition.rect">-440 -76 2783 1565.44 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
+  </chain>
+  <chain id="chain6" out="03:59:59.967">
+    <property name="length">04:00:00.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">right_idleAndBlown.mkv</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="meta.media.nb_streams">2</property>
+    <property name="meta.media.0.stream.type">video</property>
+    <property name="meta.media.0.stream.frame_rate">30</property>
+    <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.width">2560</property>
+    <property name="meta.media.0.codec.height">1440</property>
+    <property name="meta.media.0.codec.rotate">0</property>
+    <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+    <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.colorspace">709</property>
+    <property name="meta.media.0.codec.color_trc">1</property>
+    <property name="meta.media.0.codec.name">h264</property>
+    <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+    <property name="meta.media.0.codec.bit_rate">0</property>
+    <property name="meta.attr.0.stream.DURATION.markup">00:03:17.201000000</property>
+    <property name="meta.media.1.stream.type">audio</property>
+    <property name="meta.media.1.codec.sample_fmt">fltp</property>
+    <property name="meta.media.1.codec.sample_rate">48000</property>
+    <property name="meta.media.1.codec.channels">2</property>
+    <property name="meta.media.1.codec.layout">stereo</property>
+    <property name="meta.media.1.codec.name">vorbis</property>
+    <property name="meta.media.1.codec.long_name">Vorbis</property>
+    <property name="meta.media.1.codec.bit_rate">0</property>
+    <property name="meta.attr.1.stream.DURATION.markup">00:03:17.243000000</property>
+    <property name="meta.attr.ENCODER.markup">Lavf60.16.100</property>
+    <property name="seekable">1</property>
+    <property name="meta.media.sample_aspect_num">1</property>
+    <property name="meta.media.sample_aspect_den">1</property>
+    <property name="format">3</property>
+    <property name="audio_index">1</property>
+    <property name="video_index">0</property>
+    <property name="creation_time">2026-12-05T17:38:04</property>
+    <property name="vstream">0</property>
+    <property name="meta.media.frame_rate_num">30</property>
+    <property name="meta.media.frame_rate_den">1</property>
+    <property name="meta.media.colorspace">709</property>
+    <property name="meta.media.color_trc">1</property>
+    <property name="meta.media.has_b_frames">2</property>
+    <property name="meta.media.width">2560</property>
+    <property name="meta.media.height">1440</property>
+    <property name="meta.media.aspect_ratio">1</property>
+    <property name="meta.media.color_range">mpeg</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="xml">was here</property>
+    <property name="shotcut:hash">2445dbf208527e4e3a32bbf47b70a85a</property>
+    <property name="meta.media.variable_frame_rate">1</property>
+    <property name="meta.media.top_field_first">0</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="shotcut:caption">right_idleAndBlown.mkv</property>
+    <property name="meta.shotcut.vui">1</property>
+    <link id="link0" in="00:00:17.533" out="00:00:27.300">
+      <property name="mlt_service">timeremap</property>
+      <property name="shotcut:filter">speedForward</property>
+      <property name="speed_map">00:00:00.000|=0</property>
+      <property name="speed">0</property>
+    </link>
+    <filter id="filter9" in="00:00:17.533" out="00:00:27.300">
+      <property name="rect">1589 148 666 1172 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
+    </filter>
+    <filter id="filter10" in="00:00:17.533" out="00:00:27.300">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">-440 -76 2783 1565.44 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
+  </chain>
+  <chain id="chain7" out="00:03:17.200">
+    <property name="length">00:03:17.233</property>
+    <property name="eof">pause</property>
+    <property name="resource">right_idleAndBlown.mkv</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="meta.media.nb_streams">2</property>
+    <property name="meta.media.0.stream.type">video</property>
+    <property name="meta.media.0.stream.frame_rate">30</property>
+    <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.width">2560</property>
+    <property name="meta.media.0.codec.height">1440</property>
+    <property name="meta.media.0.codec.rotate">0</property>
+    <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+    <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.colorspace">709</property>
+    <property name="meta.media.0.codec.color_trc">1</property>
+    <property name="meta.media.0.codec.name">h264</property>
+    <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+    <property name="meta.media.0.codec.bit_rate">0</property>
+    <property name="meta.attr.0.stream.DURATION.markup">00:03:17.201000000</property>
+    <property name="meta.media.1.stream.type">audio</property>
+    <property name="meta.media.1.codec.sample_fmt">fltp</property>
+    <property name="meta.media.1.codec.sample_rate">48000</property>
+    <property name="meta.media.1.codec.channels">2</property>
+    <property name="meta.media.1.codec.layout">stereo</property>
+    <property name="meta.media.1.codec.name">vorbis</property>
+    <property name="meta.media.1.codec.long_name">Vorbis</property>
+    <property name="meta.media.1.codec.bit_rate">0</property>
+    <property name="meta.attr.1.stream.DURATION.markup">00:03:17.243000000</property>
+    <property name="meta.attr.ENCODER.markup">Lavf60.16.100</property>
+    <property name="seekable">1</property>
+    <property name="meta.media.sample_aspect_num">1</property>
+    <property name="meta.media.sample_aspect_den">1</property>
+    <property name="format">3</property>
+    <property name="audio_index">1</property>
+    <property name="video_index">0</property>
+    <property name="creation_time">2026-12-05T17:38:04</property>
+    <property name="vstream">0</property>
+    <property name="meta.media.frame_rate_num">30</property>
+    <property name="meta.media.frame_rate_den">1</property>
+    <property name="meta.media.colorspace">709</property>
+    <property name="meta.media.color_trc">1</property>
+    <property name="meta.media.has_b_frames">2</property>
+    <property name="meta.media.width">2560</property>
+    <property name="meta.media.height">1440</property>
+    <property name="meta.media.aspect_ratio">1</property>
+    <property name="meta.media.color_range">mpeg</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="xml">was here</property>
+    <property name="shotcut:hash">2445dbf208527e4e3a32bbf47b70a85a</property>
+    <property name="meta.media.variable_frame_rate">1</property>
+    <property name="meta.media.top_field_first">0</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="shotcut:caption">right_idleAndBlown.mkv</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter11" in="00:02:08.433" out="00:02:32.333">
+      <property name="rect">1589 148 666 1172 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
+    </filter>
+    <filter id="filter12" in="00:02:08.433" out="00:02:32.333">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">-440 -76 2783 1565.44 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
+  </chain>
+  <chain id="chain8" out="00:03:17.200">
+    <property name="length">00:03:17.233</property>
+    <property name="eof">pause</property>
+    <property name="resource">right_idleAndBlown.mkv</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="meta.media.nb_streams">2</property>
+    <property name="meta.media.0.stream.type">video</property>
+    <property name="meta.media.0.stream.frame_rate">30</property>
+    <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.width">2560</property>
+    <property name="meta.media.0.codec.height">1440</property>
+    <property name="meta.media.0.codec.rotate">0</property>
+    <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+    <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.colorspace">709</property>
+    <property name="meta.media.0.codec.color_trc">1</property>
+    <property name="meta.media.0.codec.name">h264</property>
+    <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+    <property name="meta.media.0.codec.bit_rate">0</property>
+    <property name="meta.attr.0.stream.DURATION.markup">00:03:17.201000000</property>
+    <property name="meta.media.1.stream.type">audio</property>
+    <property name="meta.media.1.codec.sample_fmt">fltp</property>
+    <property name="meta.media.1.codec.sample_rate">48000</property>
+    <property name="meta.media.1.codec.channels">2</property>
+    <property name="meta.media.1.codec.layout">stereo</property>
+    <property name="meta.media.1.codec.name">vorbis</property>
+    <property name="meta.media.1.codec.long_name">Vorbis</property>
+    <property name="meta.media.1.codec.bit_rate">0</property>
+    <property name="meta.attr.1.stream.DURATION.markup">00:03:17.243000000</property>
+    <property name="meta.attr.ENCODER.markup">Lavf60.16.100</property>
+    <property name="seekable">1</property>
+    <property name="meta.media.sample_aspect_num">1</property>
+    <property name="meta.media.sample_aspect_den">1</property>
+    <property name="format">3</property>
+    <property name="audio_index">1</property>
+    <property name="video_index">0</property>
+    <property name="creation_time">2026-12-05T17:38:04</property>
+    <property name="vstream">0</property>
+    <property name="meta.media.frame_rate_num">30</property>
+    <property name="meta.media.frame_rate_den">1</property>
+    <property name="meta.media.colorspace">709</property>
+    <property name="meta.media.color_trc">1</property>
+    <property name="meta.media.has_b_frames">2</property>
+    <property name="meta.media.width">2560</property>
+    <property name="meta.media.height">1440</property>
+    <property name="meta.media.aspect_ratio">1</property>
+    <property name="meta.media.color_range">mpeg</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="xml">was here</property>
+    <property name="shotcut:hash">2445dbf208527e4e3a32bbf47b70a85a</property>
+    <property name="meta.media.variable_frame_rate">1</property>
+    <property name="meta.media.top_field_first">0</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="shotcut:caption">right_idleAndBlown.mkv</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter13" in="00:02:53.233" out="00:03:12.200">
+      <property name="rect">1589 148 666 1172 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
+    </filter>
+    <filter id="filter14" in="00:02:53.233" out="00:03:12.200">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">-440 -76 2783 1565.44 1</property>
       <property name="transition.valign">middle</property>
       <property name="transition.halign">center</property>
       <property name="shotcut:animIn">00:00:00.000</property>
@@ -492,13 +902,13 @@ background by google meet</property>
     <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <link id="link1" in="00:02:22.533" out="00:02:28.533">
+    <link id="link1" in="00:02:22.567" out="00:02:28.533">
       <property name="mlt_service">timeremap</property>
       <property name="shotcut:filter">speedForward</property>
-      <property name="speed_map">00:00:01.067|=0</property>
+      <property name="speed_map">00:00:01.033|=0</property>
       <property name="speed">0</property>
     </link>
-    <filter id="filter11" in="00:02:22.533" out="00:02:28.533">
+    <filter id="filter15" in="00:02:22.567" out="00:02:28.533">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -506,7 +916,7 @@ background by google meet</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
     </filter>
-    <filter id="filter12" in="00:02:22.533" out="00:02:28.533">
+    <filter id="filter16" in="00:02:22.567" out="00:02:28.533">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -524,12 +934,14 @@ background by google meet</property>
   <playlist id="playlist0">
     <property name="shotcut:video">1</property>
     <property name="shotcut:name">V2</property>
-    <entry producer="chain5" in="00:00:13.233" out="00:00:28.200"/>
-    <blank length="00:00:36.833"/>
-    <entry producer="chain7" in="00:01:19.567" out="00:01:31.933"/>
-    <entry producer="chain8" in="00:00:39.833" out="00:00:48.600"/>
-    <entry producer="chain9" in="00:02:22.533" out="00:02:28.533"/>
-    <filter id="filter13">
+    <entry producer="chain5" in="00:00:13.233" out="00:00:28.133"/>
+    <entry producer="chain3" in="00:00:14.933" out="00:00:17.400"/>
+    <entry producer="chain4" in="00:00:17.533" out="00:00:17.600"/>
+    <entry producer="chain6" in="00:00:17.533" out="00:00:27.300"/>
+    <entry producer="chain7" in="00:02:08.433" out="00:02:32.333"/>
+    <entry producer="chain8" in="00:02:53.233" out="00:03:12.200"/>
+    <entry producer="chain9" in="00:02:22.567" out="00:02:28.533"/>
+    <filter id="filter17">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.2.audio_level.</property>
       <property name="mlt_service">audiolevel</property>
@@ -538,10 +950,10 @@ background by google meet</property>
       <property name="shotcut:hiddenPosition">post</property>
     </filter>
   </playlist>
-  <chain id="chain0" out="00:04:45.200">
-    <property name="length">00:04:45.233</property>
+  <chain id="chain10" out="00:01:27.733">
+    <property name="length">00:01:27.767</property>
     <property name="eof">pause</property>
-    <property name="resource">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
+    <property name="resource">left_idleAndwizzedOn.mkv</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="meta.media.nb_streams">2</property>
     <property name="meta.media.0.stream.type">video</property>
@@ -557,7 +969,7 @@ background by google meet</property>
     <property name="meta.media.0.codec.name">h264</property>
     <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
     <property name="meta.media.0.codec.bit_rate">0</property>
-    <property name="meta.attr.0.stream.DURATION.markup">00:04:45.168000000</property>
+    <property name="meta.attr.0.stream.DURATION.markup">00:01:27.734000000</property>
     <property name="meta.media.1.stream.type">audio</property>
     <property name="meta.media.1.codec.sample_fmt">fltp</property>
     <property name="meta.media.1.codec.sample_rate">48000</property>
@@ -566,7 +978,7 @@ background by google meet</property>
     <property name="meta.media.1.codec.name">vorbis</property>
     <property name="meta.media.1.codec.long_name">Vorbis</property>
     <property name="meta.media.1.codec.bit_rate">0</property>
-    <property name="meta.attr.1.stream.DURATION.markup">00:04:45.221000000</property>
+    <property name="meta.attr.1.stream.DURATION.markup">00:01:27.772000000</property>
     <property name="meta.attr.ENCODER.markup">Lavf60.16.100</property>
     <property name="seekable">1</property>
     <property name="meta.media.sample_aspect_num">1</property>
@@ -574,7 +986,7 @@ background by google meet</property>
     <property name="format">3</property>
     <property name="audio_index">1</property>
     <property name="video_index">0</property>
-    <property name="creation_time">2026-12-03T19:50:27</property>
+    <property name="creation_time">2026-12-05T17:10:09</property>
     <property name="vstream">0</property>
     <property name="meta.media.frame_rate_num">30</property>
     <property name="meta.media.frame_rate_den">1</property>
@@ -588,36 +1000,39 @@ background by google meet</property>
     <property name="astream">0</property>
     <property name="shotcut:skipConvert">1</property>
     <property name="meta.media.variable_frame_rate">1</property>
+    <property name="shotcut:hash">bfe91f05aaeb2a87bfc0c35f7627697a</property>
+    <property name="ignore_points">0</property>
     <property name="meta.media.top_field_first">0</property>
     <property name="meta.media.progressive">1</property>
-    <property name="ignore_points">0</property>
-    <property name="shotcut:hash">7494ceb1a5bf72e1cb245d51902d8b38</property>
-    <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
+    <property name="shotcut:caption">left_idleAndwizzedOn.mkv</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter16" in="00:02:39.800" out="00:02:41.833">
-      <property name="rect">1589 148 666 1172 1</property>
-      <property name="circle">0</property>
-      <property name="color">#00000000</property>
-      <property name="radius">0</property>
-      <property name="mlt_service">qtcrop</property>
-      <property name="shotcut:filter">cropRectangle</property>
-      <property name="shotcut:animIn">0</property>
-      <property name="shotcut:animOut">0</property>
-    </filter>
-    <filter id="filter17" in="00:02:39.800" out="00:02:41.833">
+    <filter id="filter33" out="00:00:07.267">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
       <property name="transition.fix_rotate_x">0</property>
       <property name="transition.fill">1</property>
       <property name="transition.distort">0</property>
-      <property name="transition.rect">-1180 -76 2783.13 1565.51 1</property>
+      <property name="transition.rect">-1180 -76 2783 1565.44 1</property>
       <property name="transition.valign">middle</property>
       <property name="transition.halign">center</property>
       <property name="shotcut:animIn">00:00:00.000</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
+      <property name="disable">0</property>
+      <property name="left">1589</property>
+      <property name="right">305</property>
+      <property name="top">148</property>
+      <property name="bottom">120</property>
+    </filter>
+    <filter id="filter34" out="00:00:07.267">
+      <property name="rect">545 89 725 1260 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
     </filter>
   </chain>
   <chain id="chain11" out="00:04:45.200">
@@ -677,7 +1092,7 @@ background by google meet</property>
     <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter18" in="00:02:41.867" out="00:02:41.867">
+    <filter id="filter18" in="00:02:39.833" out="00:02:41.833">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -687,7 +1102,7 @@ background by google meet</property>
       <property name="shotcut:animIn">0</property>
       <property name="shotcut:animOut">0</property>
     </filter>
-    <filter id="filter19" in="00:02:41.867" out="00:02:41.867">
+    <filter id="filter19" in="00:02:39.833" out="00:02:41.833">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -700,6 +1115,91 @@ background by google meet</property>
       <property name="shotcut:animIn">00:00:00.000</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
+    </filter>
+  </chain>
+  <chain id="chain12" out="00:01:27.733">
+    <property name="length">00:01:27.767</property>
+    <property name="eof">pause</property>
+    <property name="resource">left_idleAndwizzedOn.mkv</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="meta.media.nb_streams">2</property>
+    <property name="meta.media.0.stream.type">video</property>
+    <property name="meta.media.0.stream.frame_rate">30</property>
+    <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.width">2560</property>
+    <property name="meta.media.0.codec.height">1440</property>
+    <property name="meta.media.0.codec.rotate">0</property>
+    <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+    <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.colorspace">709</property>
+    <property name="meta.media.0.codec.color_trc">1</property>
+    <property name="meta.media.0.codec.name">h264</property>
+    <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+    <property name="meta.media.0.codec.bit_rate">0</property>
+    <property name="meta.attr.0.stream.DURATION.markup">00:01:27.734000000</property>
+    <property name="meta.media.1.stream.type">audio</property>
+    <property name="meta.media.1.codec.sample_fmt">fltp</property>
+    <property name="meta.media.1.codec.sample_rate">48000</property>
+    <property name="meta.media.1.codec.channels">2</property>
+    <property name="meta.media.1.codec.layout">stereo</property>
+    <property name="meta.media.1.codec.name">vorbis</property>
+    <property name="meta.media.1.codec.long_name">Vorbis</property>
+    <property name="meta.media.1.codec.bit_rate">0</property>
+    <property name="meta.attr.1.stream.DURATION.markup">00:01:27.772000000</property>
+    <property name="meta.attr.ENCODER.markup">Lavf60.16.100</property>
+    <property name="seekable">1</property>
+    <property name="meta.media.sample_aspect_num">1</property>
+    <property name="meta.media.sample_aspect_den">1</property>
+    <property name="format">3</property>
+    <property name="audio_index">1</property>
+    <property name="video_index">0</property>
+    <property name="creation_time">2026-12-05T17:10:09</property>
+    <property name="vstream">0</property>
+    <property name="meta.media.frame_rate_num">30</property>
+    <property name="meta.media.frame_rate_den">1</property>
+    <property name="meta.media.colorspace">709</property>
+    <property name="meta.media.color_trc">1</property>
+    <property name="meta.media.has_b_frames">2</property>
+    <property name="meta.media.width">2560</property>
+    <property name="meta.media.height">1440</property>
+    <property name="meta.media.aspect_ratio">1</property>
+    <property name="meta.media.color_range">mpeg</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="meta.media.variable_frame_rate">1</property>
+    <property name="shotcut:hash">bfe91f05aaeb2a87bfc0c35f7627697a</property>
+    <property name="ignore_points">0</property>
+    <property name="meta.media.top_field_first">0</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="shotcut:caption">left_idleAndwizzedOn.mkv</property>
+    <property name="xml">was here</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter20" in="00:00:40.500" out="00:00:47.333">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">-1180 -76 2783 1565.44 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+      <property name="disable">0</property>
+      <property name="left">1589</property>
+      <property name="right">305</property>
+      <property name="top">148</property>
+      <property name="bottom">120</property>
+    </filter>
+    <filter id="filter21" in="00:00:40.500" out="00:00:47.333">
+      <property name="rect">545 89 725 1260 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
     </filter>
   </chain>
   <chain id="chain13" out="00:04:45.200">
@@ -845,6 +1345,12 @@ background by google meet</property>
       <property name="speed_map">00:00:00.000|=0</property>
       <property name="speed">0</property>
     </link>
+    <link id="link2" in="00:02:35.667" out="00:02:45.633">
+      <property name="mlt_service">timeremap</property>
+      <property name="shotcut:filter">speedForward</property>
+      <property name="speed_map">00:00:00.000|=0</property>
+      <property name="speed">0</property>
+    </link>
     <filter id="filter25" in="00:02:35.667" out="00:02:45.633">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
@@ -868,10 +1374,10 @@ background by google meet</property>
       <property name="transition.threads">0</property>
     </filter>
   </chain>
-  <chain id="chain15" out="00:04:45.200">
-    <property name="length">00:04:45.233</property>
+  <chain id="chain15" out="00:01:27.733">
+    <property name="length">00:01:27.767</property>
     <property name="eof">pause</property>
-    <property name="resource">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
+    <property name="resource">left_idleAndwizzedOn.mkv</property>
     <property name="mlt_service">avformat-novalidate</property>
     <property name="meta.media.nb_streams">2</property>
     <property name="meta.media.0.stream.type">video</property>
@@ -887,7 +1393,7 @@ background by google meet</property>
     <property name="meta.media.0.codec.name">h264</property>
     <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
     <property name="meta.media.0.codec.bit_rate">0</property>
-    <property name="meta.attr.0.stream.DURATION.markup">00:04:45.168000000</property>
+    <property name="meta.attr.0.stream.DURATION.markup">00:01:27.734000000</property>
     <property name="meta.media.1.stream.type">audio</property>
     <property name="meta.media.1.codec.sample_fmt">fltp</property>
     <property name="meta.media.1.codec.sample_rate">48000</property>
@@ -896,7 +1402,7 @@ background by google meet</property>
     <property name="meta.media.1.codec.name">vorbis</property>
     <property name="meta.media.1.codec.long_name">Vorbis</property>
     <property name="meta.media.1.codec.bit_rate">0</property>
-    <property name="meta.attr.1.stream.DURATION.markup">00:04:45.221000000</property>
+    <property name="meta.attr.1.stream.DURATION.markup">00:01:27.772000000</property>
     <property name="meta.attr.ENCODER.markup">Lavf60.16.100</property>
     <property name="seekable">1</property>
     <property name="meta.media.sample_aspect_num">1</property>
@@ -904,7 +1410,7 @@ background by google meet</property>
     <property name="format">3</property>
     <property name="audio_index">1</property>
     <property name="video_index">0</property>
-    <property name="creation_time">2026-12-03T19:50:27</property>
+    <property name="creation_time">2026-12-05T17:10:09</property>
     <property name="vstream">0</property>
     <property name="meta.media.frame_rate_num">30</property>
     <property name="meta.media.frame_rate_den">1</property>
@@ -918,24 +1424,14 @@ background by google meet</property>
     <property name="astream">0</property>
     <property name="shotcut:skipConvert">1</property>
     <property name="meta.media.variable_frame_rate">1</property>
+    <property name="shotcut:hash">bfe91f05aaeb2a87bfc0c35f7627697a</property>
+    <property name="ignore_points">0</property>
     <property name="meta.media.top_field_first">0</property>
     <property name="meta.media.progressive">1</property>
-    <property name="ignore_points">0</property>
-    <property name="shotcut:hash">7494ceb1a5bf72e1cb245d51902d8b38</property>
-    <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
+    <property name="shotcut:caption">left_idleAndwizzedOn.mkv</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter27" in="00:03:07.867" out="00:03:20.533">
-      <property name="rect">1589 148 666 1172 1</property>
-      <property name="circle">0</property>
-      <property name="color">#00000000</property>
-      <property name="radius">0</property>
-      <property name="mlt_service">qtcrop</property>
-      <property name="shotcut:filter">cropRectangle</property>
-      <property name="shotcut:animIn">0</property>
-      <property name="shotcut:animOut">0</property>
-    </filter>
-    <filter id="filter28" in="00:03:07.867" out="00:03:20.533">
+    <filter id="filter27" in="00:01:07.767" out="00:01:27.733">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -948,116 +1444,21 @@ background by google meet</property>
       <property name="shotcut:animIn">00:00:00.000</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
+      <property name="disable">0</property>
+      <property name="left">1589</property>
+      <property name="right">305</property>
+      <property name="top">148</property>
+      <property name="bottom">120</property>
     </filter>
-  </chain>
-  <chain id="chain16" out="00:04:45.200">
-    <property name="length">00:04:45.233</property>
-    <property name="eof">pause</property>
-    <property name="resource">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
-    <property name="mlt_service">avformat-novalidate</property>
-    <property name="meta.media.nb_streams">2</property>
-    <property name="meta.media.0.stream.type">video</property>
-    <property name="meta.media.0.stream.frame_rate">30</property>
-    <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
-    <property name="meta.media.0.codec.width">2560</property>
-    <property name="meta.media.0.codec.height">1440</property>
-    <property name="meta.media.0.codec.rotate">0</property>
-    <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
-    <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
-    <property name="meta.media.0.codec.colorspace">709</property>
-    <property name="meta.media.0.codec.color_trc">1</property>
-    <property name="meta.media.0.codec.name">h264</property>
-    <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
-    <property name="meta.media.0.codec.bit_rate">0</property>
-    <property name="meta.attr.0.stream.DURATION.markup">00:04:45.168000000</property>
-    <property name="meta.media.1.stream.type">audio</property>
-    <property name="meta.media.1.codec.sample_fmt">fltp</property>
-    <property name="meta.media.1.codec.sample_rate">48000</property>
-    <property name="meta.media.1.codec.channels">2</property>
-    <property name="meta.media.1.codec.layout">stereo</property>
-    <property name="meta.media.1.codec.name">vorbis</property>
-    <property name="meta.media.1.codec.long_name">Vorbis</property>
-    <property name="meta.media.1.codec.bit_rate">0</property>
-    <property name="meta.attr.1.stream.DURATION.markup">00:04:45.221000000</property>
-    <property name="meta.attr.ENCODER.markup">Lavf60.16.100</property>
-    <property name="seekable">1</property>
-    <property name="meta.media.sample_aspect_num">1</property>
-    <property name="meta.media.sample_aspect_den">1</property>
-    <property name="format">3</property>
-    <property name="audio_index">1</property>
-    <property name="video_index">0</property>
-    <property name="creation_time">2026-12-03T19:50:27</property>
-    <property name="vstream">0</property>
-    <property name="meta.media.frame_rate_num">30</property>
-    <property name="meta.media.frame_rate_den">1</property>
-    <property name="meta.media.colorspace">709</property>
-    <property name="meta.media.color_trc">1</property>
-    <property name="meta.media.has_b_frames">2</property>
-    <property name="meta.media.width">2560</property>
-    <property name="meta.media.height">1440</property>
-    <property name="meta.media.aspect_ratio">1</property>
-    <property name="meta.media.color_range">mpeg</property>
-    <property name="astream">0</property>
-    <property name="shotcut:skipConvert">1</property>
-    <property name="meta.media.variable_frame_rate">1</property>
-    <property name="meta.media.top_field_first">0</property>
-    <property name="meta.media.progressive">1</property>
-    <property name="ignore_points">0</property>
-    <property name="shotcut:hash">7494ceb1a5bf72e1cb245d51902d8b38</property>
-    <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
-    <property name="xml">was here</property>
-    <property name="meta.shotcut.vui">1</property>
-    <filter id="filter29" in="00:03:41.467" out="00:03:53.667">
-      <property name="rect">1589 148 666 1172 1</property>
+    <filter id="filter28" in="00:01:07.767" out="00:01:27.733">
+      <property name="rect">545 89 725 1260 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
       <property name="radius">0</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
-      <property name="shotcut:animIn">0</property>
-      <property name="shotcut:animOut">0</property>
-    </filter>
-    <filter id="filter30" in="00:03:41.467" out="00:03:53.667">
-      <property name="background">color:#00000000</property>
-      <property name="mlt_service">affine</property>
-      <property name="shotcut:filter">affineSizePosition</property>
-      <property name="transition.fix_rotate_x">0</property>
-      <property name="transition.fill">1</property>
-      <property name="transition.distort">0</property>
-      <property name="transition.rect">-1180 -76 2783 1565.44 1</property>
-      <property name="transition.valign">middle</property>
-      <property name="transition.halign">center</property>
-      <property name="shotcut:animIn">00:00:00.000</property>
-      <property name="shotcut:animOut">00:00:00.000</property>
-      <property name="transition.threads">0</property>
     </filter>
   </chain>
-  <tractor id="tractor0" in="00:00:00.000" out="00:00:00.500">
-    <property name="shotcut:transition">lumaMix</property>
-    <track producer="chain15" in="00:03:20.033" out="00:03:20.533"/>
-    <track producer="chain16" in="00:03:41.467" out="00:03:41.967"/>
-    <transition id="transition0" out="00:00:00.500">
-      <property name="a_track">0</property>
-      <property name="b_track">1</property>
-      <property name="factory">loader</property>
-      <property name="mlt_service">luma</property>
-      <property name="alpha_over">1</property>
-      <property name="fix_background_alpha">1</property>
-    </transition>
-    <transition id="transition1" out="00:00:00.500">
-      <property name="a_track">0</property>
-      <property name="b_track">1</property>
-      <property name="duck_threshold">0</property>
-      <property name="duck_attenuation">-12</property>
-      <property name="duck_level">0</property>
-      <property name="duck_fade_in">1500</property>
-      <property name="duck_fade_out">250</property>
-      <property name="prefix"></property>
-      <property name="mlt_service">mix</property>
-      <property name="start">-2</property>
-      <property name="accepts_blanks">1</property>
-    </transition>
-  </tractor>
   <chain id="chain17" out="03:59:59.967">
     <property name="length">04:00:00.000</property>
     <property name="eof">pause</property>
@@ -1115,13 +1516,13 @@ background by google meet</property>
     <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <link id="link5" in="00:03:53.933" out="00:03:57.300">
+    <link id="link5" in="00:03:53.933" out="00:03:57.233">
       <property name="mlt_service">timeremap</property>
       <property name="shotcut:filter">speedForward</property>
       <property name="speed_map">00:00:00.000|=0</property>
       <property name="speed">0</property>
     </link>
-    <filter id="filter31" in="00:03:53.933" out="00:03:57.300">
+    <filter id="filter31" in="00:03:53.933" out="00:03:57.233">
       <property name="rect">1589 148 666 1172 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -1131,7 +1532,7 @@ background by google meet</property>
       <property name="shotcut:animIn">0</property>
       <property name="shotcut:animOut">0</property>
     </filter>
-    <filter id="filter32" in="00:03:53.933" out="00:03:57.300">
+    <filter id="filter32" in="00:03:53.933" out="00:03:57.233">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -1203,7 +1604,7 @@ background by google meet</property>
     <property name="shotcut:caption">simplescreenrecorder-2026-12-03_14.45.41.mkv</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter33" in="00:04:11.167" out="00:04:21.167">
+    <filter id="filter29" in="00:04:11.167" out="00:04:21.033">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -1222,7 +1623,91 @@ background by google meet</property>
       <property name="top">148</property>
       <property name="bottom">120</property>
     </filter>
-    <filter id="filter34" in="00:04:11.167" out="00:04:21.133">
+    <filter id="filter30" in="00:04:11.167" out="00:04:21.033">
+      <property name="rect">545 89 725 1260 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+    </filter>
+  </chain>
+  <chain id="chain16" out="00:00:13.300">
+    <property name="length">00:00:13.333</property>
+    <property name="eof">pause</property>
+    <property name="resource">left_smugIdle.mkv</property>
+    <property name="mlt_service">avformat-novalidate</property>
+    <property name="meta.media.nb_streams">2</property>
+    <property name="meta.media.0.stream.type">video</property>
+    <property name="meta.media.0.stream.frame_rate">30</property>
+    <property name="meta.media.0.stream.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.width">2560</property>
+    <property name="meta.media.0.codec.height">1440</property>
+    <property name="meta.media.0.codec.rotate">0</property>
+    <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+    <property name="meta.media.0.codec.sample_aspect_ratio">1</property>
+    <property name="meta.media.0.codec.colorspace">709</property>
+    <property name="meta.media.0.codec.color_trc">1</property>
+    <property name="meta.media.0.codec.name">h264</property>
+    <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+    <property name="meta.media.0.codec.bit_rate">0</property>
+    <property name="meta.attr.0.stream.DURATION.markup">00:00:13.301000000</property>
+    <property name="meta.media.1.stream.type">audio</property>
+    <property name="meta.media.1.codec.sample_fmt">fltp</property>
+    <property name="meta.media.1.codec.sample_rate">48000</property>
+    <property name="meta.media.1.codec.channels">2</property>
+    <property name="meta.media.1.codec.layout">stereo</property>
+    <property name="meta.media.1.codec.name">vorbis</property>
+    <property name="meta.media.1.codec.long_name">Vorbis</property>
+    <property name="meta.media.1.codec.bit_rate">0</property>
+    <property name="meta.attr.1.stream.DURATION.markup">00:00:13.343000000</property>
+    <property name="meta.attr.ENCODER.markup">Lavf60.16.100</property>
+    <property name="seekable">1</property>
+    <property name="meta.media.sample_aspect_num">1</property>
+    <property name="meta.media.sample_aspect_den">1</property>
+    <property name="format">3</property>
+    <property name="audio_index">1</property>
+    <property name="video_index">0</property>
+    <property name="creation_time">2026-12-05T17:43:42</property>
+    <property name="vstream">0</property>
+    <property name="meta.media.frame_rate_num">30</property>
+    <property name="meta.media.frame_rate_den">1</property>
+    <property name="meta.media.colorspace">709</property>
+    <property name="meta.media.color_trc">1</property>
+    <property name="meta.media.has_b_frames">2</property>
+    <property name="meta.media.width">2560</property>
+    <property name="meta.media.height">1440</property>
+    <property name="meta.media.aspect_ratio">1</property>
+    <property name="meta.media.color_range">mpeg</property>
+    <property name="astream">0</property>
+    <property name="shotcut:skipConvert">1</property>
+    <property name="xml">was here</property>
+    <property name="shotcut:hash">4f544e1ccd9f9476efa0776345958287</property>
+    <property name="meta.media.variable_frame_rate">1</property>
+    <property name="meta.media.top_field_first">0</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="shotcut:caption">left_smugIdle.mkv</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter35" out="00:00:08.333">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
+      <property name="transition.rect">-1180 -76 2783 1565.44 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+      <property name="disable">0</property>
+      <property name="left">1589</property>
+      <property name="right">305</property>
+      <property name="top">148</property>
+      <property name="bottom">120</property>
+    </filter>
+    <filter id="filter36" out="00:00:08.333">
       <property name="rect">545 89 725 1260 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -1314,18 +1799,17 @@ background by google meet</property>
   <playlist id="playlist1">
     <property name="shotcut:video">1</property>
     <property name="shotcut:name">V3</property>
-    <blank length="00:00:07.267"/>
-    <entry producer="chain0" in="00:02:39.800" out="00:02:41.833"/>
-    <entry producer="chain11" in="00:02:41.867" out="00:02:41.867"/>
-    <blank length="00:00:06.833"/>
+    <entry producer="chain10" in="00:00:00.000" out="00:00:07.267"/>
+    <entry producer="chain11" in="00:02:39.833" out="00:02:41.833"/>
+    <entry producer="chain12" in="00:00:40.500" out="00:00:47.333"/>
     <entry producer="chain13" in="00:02:33.667" out="00:02:34.767"/>
     <entry producer="chain14" in="00:02:35.667" out="00:02:45.633"/>
-    <entry producer="chain15" in="00:03:07.867" out="00:03:20.000"/>
-    <entry producer="tractor0" in="00:00:00.000" out="00:00:00.500"/>
-    <entry producer="chain16" in="00:03:42.000" out="00:03:53.667"/>
-    <entry producer="chain17" in="00:03:53.933" out="00:03:57.300"/>
-    <entry producer="chain18" in="00:04:11.167" out="00:04:21.133"/>
-    <blank length="00:00:08.267"/>
+    <entry producer="chain15" in="00:01:07.767" out="00:01:27.733"/>
+    <blank length="00:00:00.600"/>
+    <entry producer="chain17" in="00:03:53.933" out="00:03:57.233"/>
+    <blank length="00:00:02.767"/>
+    <entry producer="chain18" in="00:04:11.167" out="00:04:21.033"/>
+    <entry producer="chain16" in="00:00:00.000" out="00:00:08.333"/>
     <entry producer="chain20" in="00:04:35.733" out="00:04:41.367"/>
     <filter id="filter39">
       <property name="iec_scale">1</property>
@@ -1336,7 +1820,7 @@ background by google meet</property>
       <property name="shotcut:hiddenPosition">post</property>
     </filter>
   </playlist>
-  <chain id="chain1" out="00:00:10.767">
+  <chain id="chain19" out="00:00:10.767">
     <property name="length">00:00:10.800</property>
     <property name="eof">pause</property>
     <property name="resource">simplescreenrecorder-2026-12-04_10.46.03.mkv</property>
@@ -1397,7 +1881,7 @@ background by google meet</property>
     <property name="shotcut:audio">1</property>
     <property name="shotcut:name">A1</property>
     <blank length="00:00:17.333"/>
-    <entry producer="chain1" in="00:00:00.000" out="00:00:10.767"/>
+    <entry producer="chain19" in="00:00:00.000" out="00:00:10.767"/>
     <filter id="filter40">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.4.audio_level.</property>
@@ -1739,7 +2223,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter50" out="00:00:02.767">
+    <filter id="filter50" out="00:00:03.300">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5381,7 +5865,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter227" out="00:00:03.367">
+    <filter id="filter227" out="00:00:11.100">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5395,7 +5879,7 @@ background by google meet</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter228" out="00:00:03.367">
+    <filter id="filter228" out="00:00:11.100">
       <property name="start">1</property>
       <property name="level">1</property>
       <property name="mlt_service">brightness</property>
@@ -5403,7 +5887,15 @@ background by google meet</property>
       <property name="alpha">00:00:00.000=0;00:00:00.300=1</property>
       <property name="shotcut:animIn">10</property>
     </filter>
-    <filter id="filter229" out="00:00:03.367">
+    <filter id="filter229" out="00:00:11.100">
+      <property name="start">1</property>
+      <property name="level">1</property>
+      <property name="mlt_service">brightness</property>
+      <property name="shotcut:filter">fadeOutBrightness</property>
+      <property name="alpha">00:00:10.633=1;00:00:11.100=0</property>
+      <property name="shotcut:animOut">15</property>
+    </filter>
+    <filter id="filter230" out="00:00:11.100">
       <property name="window">75</property>
       <property name="max_gain">20dB</property>
       <property name="level">00:00:00.000=-60;00:00:00.300=0</property>
@@ -5411,6 +5903,15 @@ background by google meet</property>
       <property name="mlt_service">volume</property>
       <property name="shotcut:filter">fadeInVolume</property>
       <property name="shotcut:animIn">10</property>
+    </filter>
+    <filter id="filter231" out="00:00:11.100">
+      <property name="window">75</property>
+      <property name="max_gain">20dB</property>
+      <property name="level">00:00:10.633=0;00:00:11.100=-60</property>
+      <property name="channel_mask">-1</property>
+      <property name="mlt_service">volume</property>
+      <property name="shotcut:filter">fadeOutVolume</property>
+      <property name="shotcut:animOut">15</property>
     </filter>
   </producer>
   <producer id="producer107" in="00:00:00.000" out="03:59:59.967">
@@ -5432,7 +5933,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter230" out="00:00:03.633">
+    <filter id="filter232" out="00:00:03.633">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5458,13 +5959,12 @@ background by google meet</property>
     <entry producer="producer10" in="00:00:00.067" out="00:00:00.533"/>
     <entry producer="producer11" in="00:00:00.467" out="00:00:01.033"/>
     <entry producer="producer12" in="00:00:01.067" out="00:00:03.133"/>
-    <blank length="00:00:08.667"/>
+    <blank length="00:00:00.633"/>
     <entry producer="producer13" in="00:00:00.000" out="00:00:00.133"/>
     <entry producer="producer14" in="00:00:00.000" out="00:00:00.133"/>
     <entry producer="producer15" in="00:00:00.000" out="00:00:00.133"/>
     <entry producer="producer16" in="00:00:00.000" out="00:00:00.133"/>
-    <entry producer="producer17" in="00:00:00.000" out="00:00:02.767"/>
-    <blank length="00:00:00.533"/>
+    <entry producer="producer17" in="00:00:00.000" out="00:00:03.300"/>
     <entry producer="producer18" in="00:00:00.400" out="00:00:00.500"/>
     <entry producer="producer19" in="00:00:00.000" out="00:00:00.100"/>
     <entry producer="producer20" in="00:00:00.000" out="00:00:00.100"/>
@@ -5553,10 +6053,10 @@ background by google meet</property>
     <entry producer="producer103" in="00:00:00.000" out="00:00:00.100"/>
     <entry producer="producer104" in="00:00:00.000" out="00:00:00.100"/>
     <entry producer="producer105" in="00:00:00.000" out="00:00:00.100"/>
-    <entry producer="producer106" in="00:00:00.000" out="00:00:03.367"/>
-    <blank length="00:00:20.233"/>
+    <entry producer="producer106" in="00:00:00.000" out="00:00:11.100"/>
+    <blank length="00:00:19.433"/>
     <entry producer="producer107" in="00:00:00.000" out="00:00:03.633"/>
-    <filter id="filter231">
+    <filter id="filter233">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.5.audio_level.</property>
       <property name="mlt_service">audiolevel</property>
@@ -5584,7 +6084,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter232" out="00:00:00.533">
+    <filter id="filter234" out="00:00:00.533">
       <property name="rect">0 1179 2560 261 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5592,7 +6092,7 @@ background by google meet</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
     </filter>
-    <filter id="filter233" out="00:00:00.533">
+    <filter id="filter235" out="00:00:00.533">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5626,7 +6126,7 @@ background by google meet</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter234" in="00:00:00.067" out="00:00:05.533">
+    <filter id="filter236" in="00:00:00.067" out="00:00:05.533">
       <property name="rect">0 1179 2560 261 1</property>
       <property name="circle">0</property>
       <property name="color">#00000000</property>
@@ -5634,7 +6134,7 @@ background by google meet</property>
       <property name="mlt_service">qtcrop</property>
       <property name="shotcut:filter">cropRectangle</property>
     </filter>
-    <filter id="filter235" in="00:00:00.067" out="00:00:05.533">
+    <filter id="filter237" in="00:00:00.067" out="00:00:05.533">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5650,50 +6150,6 @@ background by google meet</property>
     </filter>
   </producer>
   <producer id="producer110" in="00:00:00.000" out="03:59:59.967">
-    <property name="length">04:00:00.000</property>
-    <property name="eof">pause</property>
-    <property name="resource">1c15da5f-c563-4f0e-bccc-16f8028be33f.png</property>
-    <property name="ttl">1</property>
-    <property name="aspect_ratio">1</property>
-    <property name="meta.media.progressive">1</property>
-    <property name="seekable">1</property>
-    <property name="format">2</property>
-    <property name="meta.media.width">1024</property>
-    <property name="meta.media.height">1024</property>
-    <property name="mlt_service">qimage</property>
-    <property name="creation_time">2026-12-04T15:53:38</property>
-    <property name="shotcut:skipConvert">0</property>
-    <property name="shotcut:caption">1c15da5f-c563-4f0e-bccc-16f8028be33f.png</property>
-    <property name="shotcut:hash">4017bd4e459edf5692e008f7c076add6</property>
-    <property name="ignore_points">0</property>
-    <property name="xml">was here</property>
-    <property name="meta.shotcut.vui">1</property>
-    <filter id="filter236" in="00:00:00.067" out="00:00:00.533">
-      <property name="rect">0 1179 2560 261 1</property>
-      <property name="circle">0</property>
-      <property name="color">#00000000</property>
-      <property name="radius">0</property>
-      <property name="mlt_service">qtcrop</property>
-      <property name="shotcut:filter">cropRectangle</property>
-      <property name="shotcut:animIn">0</property>
-      <property name="shotcut:animOut">0</property>
-    </filter>
-    <filter id="filter237" in="00:00:00.067" out="00:00:00.533">
-      <property name="background">color:#00000000</property>
-      <property name="mlt_service">affine</property>
-      <property name="shotcut:filter">affineSizePosition</property>
-      <property name="transition.fix_rotate_x">0</property>
-      <property name="transition.fill">1</property>
-      <property name="transition.distort">0</property>
-      <property name="transition.rect">560 -300 1440 1440 1</property>
-      <property name="transition.valign">middle</property>
-      <property name="transition.halign">center</property>
-      <property name="shotcut:animIn">00:00:00.000</property>
-      <property name="shotcut:animOut">00:00:00.000</property>
-      <property name="transition.threads">0</property>
-    </filter>
-  </producer>
-  <producer id="producer111" in="00:00:00.000" out="03:59:59.967">
     <property name="length">04:00:00.000</property>
     <property name="eof">pause</property>
     <property name="resource">1c15da5f-c563-4f0e-bccc-16f8028be33f.png</property>
@@ -5729,6 +6185,50 @@ background by google meet</property>
       <property name="transition.fix_rotate_x">0</property>
       <property name="transition.fill">1</property>
       <property name="transition.distort">0</property>
+      <property name="transition.rect">560 -300 1440 1440 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
+  </producer>
+  <producer id="producer111" in="00:00:00.000" out="03:59:59.967">
+    <property name="length">04:00:00.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">1c15da5f-c563-4f0e-bccc-16f8028be33f.png</property>
+    <property name="ttl">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="seekable">1</property>
+    <property name="format">2</property>
+    <property name="meta.media.width">1024</property>
+    <property name="meta.media.height">1024</property>
+    <property name="mlt_service">qimage</property>
+    <property name="creation_time">2026-12-04T15:53:38</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="shotcut:caption">1c15da5f-c563-4f0e-bccc-16f8028be33f.png</property>
+    <property name="shotcut:hash">4017bd4e459edf5692e008f7c076add6</property>
+    <property name="ignore_points">0</property>
+    <property name="xml">was here</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter240" in="00:00:00.067" out="00:00:00.533">
+      <property name="rect">0 1179 2560 261 1</property>
+      <property name="circle">0</property>
+      <property name="color">#00000000</property>
+      <property name="radius">0</property>
+      <property name="mlt_service">qtcrop</property>
+      <property name="shotcut:filter">cropRectangle</property>
+      <property name="shotcut:animIn">0</property>
+      <property name="shotcut:animOut">0</property>
+    </filter>
+    <filter id="filter241" in="00:00:00.067" out="00:00:00.533">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">0</property>
       <property name="transition.rect">560 -100 1440 1440 1</property>
       <property name="transition.valign">middle</property>
       <property name="transition.halign">center</property>
@@ -5750,7 +6250,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="seekable">1</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter240" out="00:00:02.667">
+    <filter id="filter242" out="00:00:02.667">
       <property name="argument">Worry no more with
 READING WIZARD!
 Download the app to
@@ -5796,7 +6296,7 @@ TODAY!</property>
     <property name="ignore_points">0</property>
     <property name="xml">was here</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter241" in="00:00:10.000" out="00:00:22.533">
+    <filter id="filter243" in="00:00:10.000" out="00:00:17.900">
       <property name="background">color:#00000000</property>
       <property name="mlt_service">affine</property>
       <property name="shotcut:filter">affineSizePosition</property>
@@ -5810,7 +6310,7 @@ TODAY!</property>
       <property name="shotcut:animOut">00:00:00.000</property>
       <property name="transition.threads">0</property>
     </filter>
-    <filter id="filter242" in="00:00:10.000" out="00:00:22.533">
+    <filter id="filter244" in="00:00:10.000" out="00:00:17.900">
       <property name="start">1</property>
       <property name="level">1</property>
       <property name="mlt_service">brightness</property>
@@ -5818,15 +6318,7 @@ TODAY!</property>
       <property name="alpha">00:00:00.000=0;00:00:03.767=1</property>
       <property name="shotcut:animIn">114</property>
     </filter>
-    <filter id="filter243" in="00:00:10.000" out="00:00:22.533">
-      <property name="start">1</property>
-      <property name="level">1</property>
-      <property name="mlt_service">brightness</property>
-      <property name="shotcut:filter">fadeOutBrightness</property>
-      <property name="alpha">00:00:10.567=1;00:00:12.533=0</property>
-      <property name="shotcut:animOut">60</property>
-    </filter>
-    <filter id="filter244" in="00:00:10.000" out="00:00:22.533">
+    <filter id="filter245" in="00:00:10.000" out="00:00:17.900">
       <property name="window">75</property>
       <property name="max_gain">20dB</property>
       <property name="level">00:00:00.000=-60;00:00:03.767=0</property>
@@ -5835,17 +6327,59 @@ TODAY!</property>
       <property name="shotcut:filter">fadeInVolume</property>
       <property name="shotcut:animIn">114</property>
     </filter>
-    <filter id="filter245" in="00:00:10.000" out="00:00:22.533">
+  </producer>
+  <producer id="producer114" in="00:00:00.000" out="03:59:59.967">
+    <property name="length">04:00:00.000</property>
+    <property name="eof">pause</property>
+    <property name="resource">Capture_2026-12-04_11-41-18.png</property>
+    <property name="ttl">1</property>
+    <property name="aspect_ratio">1</property>
+    <property name="meta.media.progressive">1</property>
+    <property name="seekable">1</property>
+    <property name="format">1</property>
+    <property name="meta.media.width">148</property>
+    <property name="meta.media.height">12</property>
+    <property name="mlt_service">qimage</property>
+    <property name="creation_time">2026-12-04T16:41:22</property>
+    <property name="shotcut:skipConvert">0</property>
+    <property name="shotcut:caption">Capture_2026-12-04_11-41-18.png</property>
+    <property name="shotcut:hash">2c2828c6bcf4fc7a8f3aab2dfbc9e770</property>
+    <property name="ignore_points">0</property>
+    <property name="xml">was here</property>
+    <property name="meta.shotcut.vui">1</property>
+    <filter id="filter246" in="00:00:17.933" out="00:00:22.533">
+      <property name="background">color:#00000000</property>
+      <property name="mlt_service">affine</property>
+      <property name="shotcut:filter">affineSizePosition</property>
+      <property name="transition.fix_rotate_x">0</property>
+      <property name="transition.fill">1</property>
+      <property name="transition.distort">1</property>
+      <property name="transition.rect">1288.2 102.316 720.055 1253.36 1</property>
+      <property name="transition.valign">middle</property>
+      <property name="transition.halign">center</property>
+      <property name="shotcut:animIn">00:00:00.000</property>
+      <property name="shotcut:animOut">00:00:00.000</property>
+      <property name="transition.threads">0</property>
+    </filter>
+    <filter id="filter247" in="00:00:17.933" out="00:00:22.533">
+      <property name="start">1</property>
+      <property name="level">1</property>
+      <property name="mlt_service">brightness</property>
+      <property name="shotcut:filter">fadeOutBrightness</property>
+      <property name="alpha">00:00:02.633=1;00:00:04.600=0</property>
+      <property name="shotcut:animOut">60</property>
+    </filter>
+    <filter id="filter248" in="00:00:17.933" out="00:00:22.533">
       <property name="window">75</property>
       <property name="max_gain">20dB</property>
-      <property name="level">00:00:10.567=0;00:00:12.533=-60</property>
+      <property name="level">00:00:02.633=0;00:00:04.600=-60</property>
       <property name="channel_mask">-1</property>
       <property name="mlt_service">volume</property>
       <property name="shotcut:filter">fadeOutVolume</property>
       <property name="shotcut:animOut">60</property>
     </filter>
   </producer>
-  <producer id="producer114" in="00:00:00.000" out="03:59:59.967">
+  <producer id="producer115" in="00:00:00.000" out="03:59:59.967">
     <property name="length">04:00:00.000</property>
     <property name="eof">pause</property>
     <property name="resource">#00000000</property>
@@ -5858,7 +6392,7 @@ TODAY!</property>
     <property name="xml">was here</property>
     <property name="seekable">1</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter246" out="00:00:01.900">
+    <filter id="filter249" out="00:00:01.900">
       <property name="argument">all images and footage made by kevyn carmody.
 background by google meet</property>
       <property name="geometry">0 1080 2560 360 1</property>
@@ -5891,11 +6425,12 @@ background by google meet</property>
     <entry producer="producer110" in="00:00:00.067" out="00:00:00.533"/>
     <entry producer="producer111" in="00:00:00.067" out="00:00:00.533"/>
     <entry producer="producer112" in="00:00:00.000" out="00:00:02.667"/>
-    <blank length="00:00:37.767"/>
-    <entry producer="producer113" in="00:00:10.000" out="00:00:22.533"/>
+    <blank length="00:00:36.667"/>
+    <entry producer="producer113" in="00:00:10.000" out="00:00:17.900"/>
+    <entry producer="producer114" in="00:00:17.933" out="00:00:22.533"/>
     <blank length="00:00:00.433"/>
-    <entry producer="producer114" in="00:00:00.000" out="00:00:01.900"/>
-    <filter id="filter247">
+    <entry producer="producer115" in="00:00:00.000" out="00:00:01.900"/>
+    <filter id="filter250">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.6.audio_level.</property>
       <property name="mlt_service">audiolevel</property>
@@ -5904,7 +6439,7 @@ background by google meet</property>
       <property name="shotcut:hiddenPosition">post</property>
     </filter>
   </playlist>
-  <producer id="producer115" in="00:00:00.000" out="03:59:59.967">
+  <producer id="producer116" in="00:00:00.000" out="03:59:59.967">
     <property name="length">04:00:00.000</property>
     <property name="eof">pause</property>
     <property name="resource">#00000000</property>
@@ -5916,7 +6451,7 @@ background by google meet</property>
     <property name="xml">was here</property>
     <property name="seekable">1</property>
     <property name="meta.shotcut.vui">1</property>
-    <filter id="filter248" out="00:00:07.867">
+    <filter id="filter251" out="00:00:07.867">
       <property name="argument">Has this ever happened to you?</property>
       <property name="geometry">8 314 2560 360 1</property>
       <property name="family">Sans</property>
@@ -5943,8 +6478,8 @@ background by google meet</property>
     <property name="shotcut:video">1</property>
     <property name="shotcut:name">V6</property>
     <blank length="00:00:19.433"/>
-    <entry producer="producer115" in="00:00:00.000" out="00:00:07.867"/>
-    <filter id="filter249">
+    <entry producer="producer116" in="00:00:00.000" out="00:00:07.867"/>
+    <filter id="filter252">
       <property name="iec_scale">1</property>
       <property name="prefix">meta.audio.track.7.audio_level.</property>
       <property name="mlt_service">audiolevel</property>
@@ -5953,10 +6488,23 @@ background by google meet</property>
       <property name="shotcut:hiddenPosition">post</property>
     </filter>
   </playlist>
-  <tractor id="tractor1" title="Shotcut version 26.11.15" in="00:00:00.000" out="00:01:20.033">
+  <playlist id="playlist7">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V7</property>
+    <blank length="00:00:00.033"/>
+    <filter id="filter253">
+      <property name="iec_scale">1</property>
+      <property name="prefix">meta.audio.track.8.audio_level.</property>
+      <property name="mlt_service">audiolevel</property>
+      <property name="shotcut:filter">audioLevel</property>
+      <property name="shotcut:hidden">1</property>
+      <property name="shotcut:hiddenPosition">post</property>
+    </filter>
+  </playlist>
+  <tractor id="tractor1" title="Shotcut version 26.11.15" in="00:00:00.000" out="00:01:19.033">
     <property name="shotcut:colorTransfer">sdr</property>
     <property name="shotcut">1</property>
-    <property name="shotcut:scaleFactor">2.207</property>
+    <property name="shotcut:scaleFactor">1.20102</property>
     <property name="shotcut:projectAudioChannels">2</property>
     <property name="shotcut:projectFolder">0</property>
     <property name="shotcut:processingMode">Native8Cpu</property>
@@ -5970,6 +6518,7 @@ background by google meet</property>
     <track producer="playlist4"/>
     <track producer="playlist5"/>
     <track producer="playlist6"/>
+    <track producer="playlist7"/>
     <transition id="transition2">
       <property name="a_track">0</property>
       <property name="b_track">1</property>
@@ -6029,6 +6578,29 @@ background by google meet</property>
       <property name="mlt_service">qtblend</property>
       <property name="threads">0</property>
       <property name="disable">0</property>
+    </transition>
+    <transition id="transition0">
+      <property name="a_track">1</property>
+      <property name="b_track">8</property>
+      <property name="compositing">0</property>
+      <property name="distort">0</property>
+      <property name="rotate_center">0</property>
+      <property name="mlt_service">qtblend</property>
+      <property name="threads">0</property>
+      <property name="disable">0</property>
+    </transition>
+    <transition id="transition1">
+      <property name="a_track">0</property>
+      <property name="b_track">8</property>
+      <property name="duck_threshold">0</property>
+      <property name="duck_attenuation">-12</property>
+      <property name="duck_level">0</property>
+      <property name="duck_fade_in">1500</property>
+      <property name="duck_fade_out">250</property>
+      <property name="prefix">meta.audio.track.8.</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
     </transition>
     <transition id="transition8">
       <property name="a_track">0</property>
